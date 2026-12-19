@@ -2,7 +2,7 @@
 
 ## Current state (2026-12-19)
 
-**Live:** everything through the "Appetizers section and maintenance setup" commit (see history item 13). Nothing is pending locally.
+**Live:** everything through commit `608ce70` ("Add Appetizers section and maintenance setup", deployed 2026-12-19, both Actions runs green). Nothing else is pending.
 
 What that commit added:
 - New **Appetizers** section (`appetizers/index.md`, order 900, icon `star`). Bacon-wrapped dates, endive cups (from `holiday-meals/`) and pickled deviled eggs (from `sides/`) moved there with `git mv` and retagged `Appetizer`. Their URLs changed.
@@ -27,6 +27,7 @@ What that commit added:
 11. **More recipes:** coconut jasmine rice (Sides), two mahi recipes (Mains), two Christmas Eve appetizers.
 12. **Appetizers section** created.
 13. **Maintenance setup:** CLAUDE.md, project-context files (02 dropped as a duplicate of CLAUDE.md), `source:` front matter, `scripts/inventory.py`, `recipe-inbox/`, project permission allowlist, checkout@v4. Published together with item 12.
+14. **Repo README** added at `.github/README.md` (not the root, which would hijack the home page).
 
 ## Decisions Conor made
 

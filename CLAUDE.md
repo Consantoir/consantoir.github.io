@@ -55,7 +55,7 @@ Each folder is a nav section; its `index.md` is the landing page. Higher `order:
 
 Pitfalls already hit:
 - `layout: page` in front matter hides a page from the sidebar. Don't use it.
-- A root `README.md` silently replaces `welcome.md` as the home page. Don't add one.
+- A root `README.md` silently replaces `welcome.md` as the home page. Don't add one. The repo README lives at `.github/README.md` (GitHub shows it on the repo page; Retype ignores dot-folders).
 - `CLAUDE.md`, `project-context/`, `scripts/` and `recipe-inbox/` are listed under `exclude:` in `retype.yml` so they aren't published. Only `recipe-inbox/` is gitignored; the rest are committed.
 
 ## Adding a recipe
