@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.5.3.831608513748">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851035042221">
 
     <!-- See retype.com -->
-    <meta name="generator" content="Retype 4.5.3">
+    <meta name="generator" content="Retype 4.6.0">
 
     <!-- Primary Meta Tags -->
     <title>Conor&#39;s Favorite Recipes</title>
@@ -37,11 +37,11 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="resources/css/retype.css?v=4.5.3.831608513748" rel="stylesheet">
+    <link href="resources/css/retype.css?v=4.6.0.851035042221" rel="stylesheet">
 
-    <script data-cfasync="false" src="resources/js/config.js?v=4.5.3.831608513748" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="resources/js/retype.js?v=4.5.3" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="resources/js/lunr.js?v=4.5.3.831608513748" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="resources/js/config.js?v=4.6.0.851035042221" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="resources/js/lunr.js?v=4.6.0.851035042221" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -155,6 +155,13 @@
 <h2 id="recipe-legend">Recipe Legend</h2>
 <p>Each recipe is tagged with badges to help you quickly find what fits your needs.</p>
 <h3 id="dietary">Dietary</h3>
+<retype-table copy-text="| Badge | Meaning |
+|-------|---------|
+| [!badge text=&quot;Vegan&quot; variant=&quot;success&quot;] | No animal products |
+| [!badge text=&quot;Vegetarian&quot; variant=&quot;success&quot;] | No meat, may contain dairy or eggs |
+| [!badge text=&quot;Dairy-Free&quot; variant=&quot;success&quot;] | Contains no dairy ingredients |
+| [!badge text=&quot;Gluten-Free&quot; variant=&quot;info&quot;] | Safe for gluten-free diets |
+| [!badge text=&quot;Soy-Free&quot; variant=&quot;secondary&quot;] | Contains no soy ingredients |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -197,7 +204,16 @@
 </tbody>
 </table>
 </div>
+</retype-table>
 <h3 id="course">Course</h3>
+<retype-table copy-text="| Badge | Meaning |
+|-------|---------|
+| [!badge text=&quot;Main Course&quot; variant=&quot;contrast&quot;] | The centerpiece of the meal |
+| [!badge text=&quot;Complete Meal&quot; variant=&quot;success&quot;] | Main + sides all in one recipe |
+| [!badge text=&quot;Side&quot; variant=&quot;ghost&quot;] | A supporting dish |
+| [!badge text=&quot;Sauce&quot; variant=&quot;ghost&quot;] | A sauce, dip, or condiment |
+| [!badge text=&quot;Dessert&quot; variant=&quot;danger&quot;] | Sweet finish |
+| [!badge text=&quot;Party Starter&quot; variant=&quot;success&quot;] | Great for crowds and gatherings |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -246,7 +262,16 @@
 </tbody>
 </table>
 </div>
+</retype-table>
 <h3 id="at-a-glance">At a Glance</h3>
+<retype-table copy-text="| Badge | Meaning |
+|-------|---------|
+| [!badge text=&quot;Serves 4&quot; variant=&quot;info&quot;] | Approximate number of servings |
+| [!badge text=&quot;~15 min&quot; variant=&quot;warning&quot;] | Estimated total time |
+| [!badge text=&quot;Make Ahead&quot; variant=&quot;warning&quot;] | Can or should be made in advance |
+| [!badge text=&quot;Make Ahead &amp; Freeze&quot; variant=&quot;success&quot;] | Freezer-friendly for meal prep |
+| [!badge text=&quot;Air Fryer&quot; variant=&quot;warning&quot;] | Requires an air fryer |
+| [!badge text=&quot;Sous Vide&quot; variant=&quot;warning&quot;] | Requires a sous vide precision cooker |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -295,6 +320,7 @@
 </tbody>
 </table>
 </div>
+</retype-table>
 
                 
                 <!-- Required only on API pages -->
