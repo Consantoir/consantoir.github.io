@@ -1,6 +1,6 @@
 # Pork Chops with Mustard Cream Sauce
 
-[!badge text="Serves 4" variant="info"] [!badge text="~30 min" variant="warning"]
+[!badge text="Main Course" variant="contrast"] [!badge text="Gluten-Free" variant="info"] [!badge text="Serves 4" variant="info"] [!badge text="~30 min" variant="warning"]
 
 Diner staple done right — pan-seared pork chops finished in the oven and draped in a rich, tangy mustard cream sauce. Turns everyday pork chops into something special.
 
@@ -38,6 +38,10 @@ Diner staple done right — pan-seared pork chops finished in the oven and drape
 
 !!!tip Don't skip the sear
 A proper hard sear in a very hot pan builds the fond (browned bits) that makes the pan sauce sing. Don't move the chops until they release naturally.
+!!!
+
+!!!warning Keeping it gluten-free
+Some stocks and broths contain gluten. Use one labeled gluten-free.
 !!!
 
 !!!info Sauce variations

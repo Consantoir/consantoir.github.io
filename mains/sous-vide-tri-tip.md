@@ -1,6 +1,6 @@
 # Sous Vide Tri-Tip with Horseradish Cream Sauce
 
-[!badge text="Serves 4–6" variant="info"] [!badge text="Sous Vide" variant="warning"] [!badge text="Complete Meal" variant="success"]
+[!badge text="Gluten-Free" variant="info"] [!badge text="Soy-Free" variant="secondary"] [!badge text="Serves 4–6" variant="info"] [!badge text="Sous Vide" variant="warning"] [!badge text="Complete Meal" variant="success"]
 
 Vacuum-sealed tri-tip cooked low and slow at 131°F, finished with a hard sear, and served alongside roasted garlic parmesan potatoes and balsamic-glazed Brussels sprouts. A complete dinner that rewards patience.
 

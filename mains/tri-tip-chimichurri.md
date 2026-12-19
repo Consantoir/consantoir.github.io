@@ -1,6 +1,6 @@
 # Tri-Tip with Chimichurri
 
-[!badge text="Serves 4–6" variant="info"] [!badge text="~45 min + rest" variant="warning"]
+[!badge text="Main Course" variant="contrast"] [!badge text="Gluten-Free" variant="info"] [!badge text="Dairy-Free" variant="success"] [!badge text="Soy-Free" variant="secondary"] [!badge text="Serves 4–6" variant="info"] [!badge text="~45 min + rest" variant="warning"]
 
 A bold, smoky spice-rubbed tri-tip paired with a bright, garlicky cilantro chimichurri. Grill or sear — either way this is a showstopper.
 

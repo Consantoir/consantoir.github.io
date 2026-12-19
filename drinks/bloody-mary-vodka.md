@@ -1,6 +1,6 @@
 # Sous Vide Bloody Mary Vodka
 
-[!badge text="Makes ~750 mL" variant="info"] [!badge text="Make Ahead" variant="warning"] [!badge text="~3 hr active" variant="success"]
+[!badge text="Drink" variant="primary"] [!badge text="Vegan" variant="success"] [!badge text="Dairy-Free" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Soy-Free" variant="secondary"] [!badge text="Makes ~750 mL" variant="info"] [!badge text="Make Ahead" variant="warning"] [!badge text="~3 hr + overnight" variant="warning"]
 
 Get all the flavors of a great Bloody Mary without mixers — infused right into the vodka. Pro tip: use high quality vodka.
 

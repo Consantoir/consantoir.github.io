@@ -1,6 +1,6 @@
 # Crispy Parmesan–Panko Air Fryer Pork Chops
 
-[!badge text="Serves 5" variant="info"] [!badge text="Air Fryer" variant="warning"] [!badge text="~15 min" variant="success"]
+[!badge text="Main Course" variant="contrast"] [!badge text="Serves 5" variant="info"] [!badge text="Air Fryer" variant="warning"] [!badge text="~15 min" variant="warning"]
 
 Boneless, ¼-inch thick pork chops with a crispy golden parmesan-panko crust. Fast, foolproof, and packed with flavor.
 

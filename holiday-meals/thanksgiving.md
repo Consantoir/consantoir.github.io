@@ -1,14 +1,24 @@
 # Thanksgiving
 
-[!badge text="Dairy-Free" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Soy-Free" variant="secondary"]
+[!badge text="Complete Meal" variant="success"] [!badge text="Dairy-Free" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Soy-Free" variant="secondary"]
 
-A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-free. Includes a day-of cooking timeline for a 4:00 PM dinner.
+A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-free.
+
+!!!warning Keeping it soy-free
+Many dairy-free butters are made with soy. Where a recipe says "olive oil or dairy-free butter," use the olive oil or check that your butter is soy-free.
+!!!
+
+!!!warning Keeping it gluten-free
+Some broths contain gluten. Use a broth labeled gluten-free for the mashed potatoes and gravy.
+!!!
 
 ---
 
 ## Recipes
 
 ==- 🍖 Maple-Dijon Spiral Ham
+
+[!badge text="Main Course" variant="contrast"]
 
 +++ Ham Ingredients
 - 1 spiral-sliced ham *(8–10 lb)*
@@ -39,6 +49,8 @@ A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-fre
 
 ==- 🥔 Instant Pot Mashed Potatoes
 
+[!badge text="Side" variant="ghost"]
+
 +++ Ingredients
 - 3 lb Yukon Gold or Russet potatoes, peeled and cubed
 - 1 cup water or broth
@@ -59,6 +71,8 @@ A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-fre
 
 ==- 🫙 Gluten-Free Gravy
 
+[!badge text="Sauce" variant="ghost"]
+
 +++ Ingredients
 - 2 tbsp olive oil or dairy-free butter
 - 2 tbsp gluten-free flour
@@ -76,6 +90,8 @@ A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-fre
 ===
 
 ==- 🍠 Mashed Yams with Marshmallows
+
+[!badge text="Side" variant="ghost"]
 
 +++ Ingredients
 - 3 lb yams or sweet potatoes, peeled and cubed
@@ -100,6 +116,8 @@ A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-fre
 
 ==- 🥦 Balsamic Roasted Brussels Sprouts
 
+[!badge text="Side" variant="ghost"]
+
 +++ Ingredients
 - 2 lb Brussels sprouts, trimmed and halved
 - 3 tbsp olive oil
@@ -117,6 +135,8 @@ A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-fre
 ===
 
 ==- 🥕 Herbed Roasted Carrots
+
+[!badge text="Side" variant="ghost"]
 
 +++ Ingredients
 - 2 lb carrots, peeled and cut

@@ -14,3 +14,5 @@ The centerpiece of the meal — steaks, pasta, stroganoff, and more.
 [!ref Pork Chops with Mustard Cream Sauce](pork-chops-mustard-cream.md)
 [!ref Chef John's Classic Beef Stroganoff](beef-stroganoff.md)
 [!ref Lemon Ricotta Pasta](lemon-ricotta-pasta.md)
+[!ref Miso-Ginger Glazed Mahi Rice Bowls](mahi-miso-ginger-bowls.md)
+[!ref Sous Vide Mahi Tacos with Mango-Lime Salsa](mahi-tacos.md)

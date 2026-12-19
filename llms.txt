@@ -3,17 +3,20 @@
 > Welcome to Conor's Favorite Recipes!
 
 - [Conor's Favorite Recipes](https://consantoir.github.io/welcome.md): Conor's Favorite Recipes
-- [Holiday Meals](https://consantoir.github.io/holiday-meals/index.md): Full holiday spreads built for the table — every dish planned, every recipe tested. All meals are dairy-free and gluten-free without sacrificing anything.
+- [Holiday Meals](https://consantoir.github.io/holiday-meals/index.md): Full holiday spreads built for the table — every dish planned, every recipe tested. The Christmas and Thanksgiving dinners are dairy-free and gluten-free without sacrificing anything.
 - [Mains](https://consantoir.github.io/mains/index.md): The centerpiece of the meal — steaks, pasta, stroganoff, and more.
 - [Quick Dinners](https://consantoir.github.io/quick-dinners/index.md): Fast, satisfying meals that don't cut corners on flavor. Ready when you don't have time to fuss.
 - [Soups](https://consantoir.github.io/soups/index.md): Warming, satisfying bowls — from weeknight easy to weekend worthy.
 - [Sides](https://consantoir.github.io/sides/index.md): Dishes that hold their own — whether alongside a main or as the whole spread.
 - [Drinks](https://consantoir.github.io/drinks/index.md): Recipes worth raising a glass to.
+- [Desserts](https://consantoir.github.io/desserts/index.md): Pies, bars, and crumbles for the sweet finish.
 
 ## Holiday Meals
 
 - [Christmas Dinner](https://consantoir.github.io/holiday-meals/christmas.md): A full Christmas feast — herb-seared beef tenderloin, all the sides, and two dessert options.
-- [Thanksgiving](https://consantoir.github.io/holiday-meals/thanksgiving.md): A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-free. Includes a day-of cooking timeline for a 4:00 PM dinner.
+- [Goat Cheese Bacon-Wrapped Dates with Maple-Balsamic Glaze](https://consantoir.github.io/holiday-meals/bacon-wrapped-dates.md): A Christmas Eve appetizer: sweet Medjool dates stuffed with thyme goat cheese, wrapped in crispy bacon, and brushed with a sticky maple-balsamic glaze. Serves 10.
+- [Endive Cups with Pear, Pomegranate & Spiced Cranberry-Orange Drizzle](https://consantoir.github.io/holiday-meals/endive-cups.md): A Christmas Eve appetizer: crisp endive leaves filled with diced pear, pomegranate seeds, and candied nuts, finished with a spiced cranberry-orange drizzle. Serves 10.
+- [Thanksgiving](https://consantoir.github.io/holiday-meals/thanksgiving.md): A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-free.
 
 ## Mains
 
@@ -23,6 +26,8 @@
 - [Lemon Ricotta Pasta](https://consantoir.github.io/mains/lemon-ricotta-pasta.md): Pasta made with spinach, garlic, shallot, lemon, and a simple creamy ricotta sauce. Serve with Parmesan cheese and fresh basil for the perfect pasta dinner.
 - [Pork Chops with Mustard Cream Sauce](https://consantoir.github.io/mains/pork-chops-mustard-cream.md): Diner staple done right — pan-seared pork chops finished in the oven and draped in a rich, tangy mustard cream sauce. Turns everyday pork chops into something special.
 - [Top Sirloin Steak with Garlic Balsamic Pan Sauce](https://consantoir.github.io/mains/sirloin-steak.md): A complete guide — marinade, pan sauce, and perfect searing technique — for a top sirloin that punches way above its price point.
+- [Miso-Ginger Glazed Mahi Rice Bowls](https://consantoir.github.io/mains/mahi-miso-ginger-bowls.md): Sous vide mahi finished under the broiler with a sticky, sweet-savory miso glaze, served over rice with quick-pickled cucumbers. Cooks straight from frozen.
+- [Sous Vide Mahi Tacos with Mango-Lime Salsa](https://consantoir.github.io/mains/mahi-tacos.md): Tender sous vide mahi with a quick hard sear, tucked into warm corn tortillas with a bright, sweet-tart mango salsa. Cooks straight from frozen.
 
 ## Quick Dinners
 
@@ -39,8 +44,16 @@
 - [Pickled Deviled Eggs with Candied Bacon Shards](https://consantoir.github.io/sides/deviled-eggs-candied-bacon.md): Beet-pickled deviled eggs topped with shards of brown sugar candied bacon. Start the eggs 3 days ahead — the bacon is made day-of.
 - [Esquites (Mexican Street Corn Salad)](https://consantoir.github.io/sides/esquites.md): The off-the-cob version of elotes — all the flavor, much easier to eat.
 - [Thai-Inspired Noodle Salad](https://consantoir.github.io/sides/thai-noodle-salad.md): Cold soba noodles in a punchy sesame-lime dressing with carrots and peanuts. Gets better the longer it sits.
+- [Instant Pot Coconut Jasmine Rice](https://consantoir.github.io/sides/coconut-jasmine-rice.md): Fluffy jasmine rice cooked in coconut milk with a little ginger, finished with lime, scallions, and sesame. Mostly hands-off. It pairs with the Miso-Ginger Glazed Mahi.
 
 ## Drinks
 
 - [Sous Vide Bloody Mary Vodka](https://consantoir.github.io/drinks/bloody-mary-vodka.md): Get all the flavors of a great Bloody Mary without mixers — infused right into the vodka. Pro tip: use high quality vodka.
 - [Jason Asano's Lemonade](https://consantoir.github.io/drinks/jason-asano-lemonade.md): Old-school lemonade built on a lemon-zest sugar (oleo saccharum) that pulls every bit of oil out of the peel. Bright, intensely lemony, and worth the wait.
+
+## Desserts
+
+- [Bourbon Apple Pie](https://consantoir.github.io/desserts/bourbon-apple-pie.md): A classic lattice-topped apple pie with the filling cooked down in butter and bourbon first, then finished with orange zest. Serve warm with vanilla ice cream and dulce de leche for a twist on à la mode.
+- [Cheesecake Lemon Bars](https://consantoir.github.io/desserts/lemon-cheesecake-bars.md): A light, lemony dessert that bakes into two layers: a tart lemon layer and a creamy cheesecake layer, all on a buttery shortbread crust.
+- [Blueberry Shortbread Bars](https://consantoir.github.io/desserts/blueberry-shortbread-bars.md): A crumbly, buttery shortbread with a hint of five-spice, pressed into a pan, layered with fresh blueberries, and topped with more crumbs.
+- [Blueberry Peach Crumble (9x13)](https://consantoir.github.io/desserts/blueberry-peach-crumble.md): Twice as many blueberries as peaches, stewed briefly on the stovetop with a warm five-spice kick, then baked under a buttery oat crumble. Made with frozen fruit, so you can make it any time of year.
