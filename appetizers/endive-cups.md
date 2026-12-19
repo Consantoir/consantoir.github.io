@@ -1,6 +1,6 @@
 # Endive Cups with Pear, Pomegranate & Spiced Cranberry-Orange Drizzle
 
-[!badge text="Party Starter" variant="success"] [!badge text="Vegan" variant="success"] [!badge text="Dairy-Free" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Makes 30" variant="info"] [!badge text="Make Ahead" variant="warning"] [!badge text="~50 min" variant="warning"]
+[!badge text="Appetizer" variant="primary"] [!badge text="Vegan" variant="success"] [!badge text="Dairy-Free" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Party Starter" variant="success"] [!badge text="Makes 30" variant="info"] [!badge text="Make Ahead" variant="warning"] [!badge text="~50 min" variant="warning"]
 
 A Christmas Eve appetizer: crisp endive leaves filled with diced pear, pomegranate seeds, and candied nuts, finished with a spiced cranberry-orange drizzle. Serves 10.
 

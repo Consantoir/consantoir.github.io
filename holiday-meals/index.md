@@ -10,8 +10,3 @@ Full holiday spreads built for the table — every dish planned, every recipe te
 
 [!ref Christmas Dinner](christmas.md)
 [!ref Thanksgiving](thanksgiving.md)
-
-### Christmas Eve Appetizers
-
-[!ref Goat Cheese Bacon-Wrapped Dates](bacon-wrapped-dates.md)
-[!ref Endive Cups with Pear & Pomegranate](endive-cups.md)

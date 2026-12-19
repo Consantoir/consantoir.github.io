@@ -1,6 +1,6 @@
 # Pickled Deviled Eggs with Candied Bacon Shards
 
-[!badge text="Side" variant="ghost"] [!badge text="Gluten-Free" variant="info"] [!badge text="Dairy-Free" variant="success"] [!badge text="Make Ahead" variant="warning"] [!badge text="Party Starter" variant="success"] [!badge text="Serves 12" variant="info"]
+[!badge text="Appetizer" variant="primary"] [!badge text="Gluten-Free" variant="info"] [!badge text="Dairy-Free" variant="success"] [!badge text="Party Starter" variant="success"] [!badge text="Serves 12" variant="info"] [!badge text="Make Ahead" variant="warning"]
 
 Beet-pickled deviled eggs topped with shards of brown sugar candied bacon.
 Start the eggs 3 days ahead — the bacon is made day-of.

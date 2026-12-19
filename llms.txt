@@ -4,6 +4,7 @@
 
 - [Conor's Favorite Recipes](https://consantoir.github.io/welcome.md): Conor's Favorite Recipes
 - [Holiday Meals](https://consantoir.github.io/holiday-meals/index.md): Full holiday spreads built for the table — every dish planned, every recipe tested. The Christmas and Thanksgiving dinners are dairy-free and gluten-free without sacrificing anything.
+- [Appetizers](https://consantoir.github.io/appetizers/index.md): Bite-sized starters for parties, holidays, and anything else that calls for a platter.
 - [Mains](https://consantoir.github.io/mains/index.md): The centerpiece of the meal — steaks, pasta, stroganoff, and more.
 - [Quick Dinners](https://consantoir.github.io/quick-dinners/index.md): Fast, satisfying meals that don't cut corners on flavor. Ready when you don't have time to fuss.
 - [Soups](https://consantoir.github.io/soups/index.md): Warming, satisfying bowls — from weeknight easy to weekend worthy.
@@ -14,9 +15,13 @@
 ## Holiday Meals
 
 - [Christmas Dinner](https://consantoir.github.io/holiday-meals/christmas.md): A full Christmas feast — herb-seared beef tenderloin, all the sides, and two dessert options.
-- [Goat Cheese Bacon-Wrapped Dates with Maple-Balsamic Glaze](https://consantoir.github.io/holiday-meals/bacon-wrapped-dates.md): A Christmas Eve appetizer: sweet Medjool dates stuffed with thyme goat cheese, wrapped in crispy bacon, and brushed with a sticky maple-balsamic glaze. Serves 10.
-- [Endive Cups with Pear, Pomegranate & Spiced Cranberry-Orange Drizzle](https://consantoir.github.io/holiday-meals/endive-cups.md): A Christmas Eve appetizer: crisp endive leaves filled with diced pear, pomegranate seeds, and candied nuts, finished with a spiced cranberry-orange drizzle. Serves 10.
 - [Thanksgiving](https://consantoir.github.io/holiday-meals/thanksgiving.md): A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-free.
+
+## Appetizers
+
+- [Goat Cheese Bacon-Wrapped Dates with Maple-Balsamic Glaze](https://consantoir.github.io/appetizers/bacon-wrapped-dates.md): A Christmas Eve appetizer: sweet Medjool dates stuffed with thyme goat cheese, wrapped in crispy bacon, and brushed with a sticky maple-balsamic glaze. Serves 10.
+- [Endive Cups with Pear, Pomegranate & Spiced Cranberry-Orange Drizzle](https://consantoir.github.io/appetizers/endive-cups.md): A Christmas Eve appetizer: crisp endive leaves filled with diced pear, pomegranate seeds, and candied nuts, finished with a spiced cranberry-orange drizzle. Serves 10.
+- [Pickled Deviled Eggs with Candied Bacon Shards](https://consantoir.github.io/appetizers/deviled-eggs-candied-bacon.md): Beet-pickled deviled eggs topped with shards of brown sugar candied bacon. Start the eggs 3 days ahead — the bacon is made day-of.
 
 ## Mains
 
@@ -41,7 +46,6 @@
 
 ## Sides
 
-- [Pickled Deviled Eggs with Candied Bacon Shards](https://consantoir.github.io/sides/deviled-eggs-candied-bacon.md): Beet-pickled deviled eggs topped with shards of brown sugar candied bacon. Start the eggs 3 days ahead — the bacon is made day-of.
 - [Esquites (Mexican Street Corn Salad)](https://consantoir.github.io/sides/esquites.md): The off-the-cob version of elotes — all the flavor, much easier to eat.
 - [Thai-Inspired Noodle Salad](https://consantoir.github.io/sides/thai-noodle-salad.md): Cold soba noodles in a punchy sesame-lime dressing with carrots and peanuts. Gets better the longer it sits.
 - [Instant Pot Coconut Jasmine Rice](https://consantoir.github.io/sides/coconut-jasmine-rice.md): Fluffy jasmine rice cooked in coconut milk with a little ginger, finished with lime, scallions, and sesame. Mostly hands-off. It pairs with the Miso-Ginger Glazed Mahi.
