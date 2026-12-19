@@ -1,6 +1,7 @@
 ---
 label: Beef Stroganoff
 order: 800
+source: "Allrecipes, Chef John (mains.pdf)"
 ---
 # Chef John's Classic Beef Stroganoff
 

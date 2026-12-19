@@ -1,6 +1,7 @@
 ---
 label: Mahi Tacos
 order: 400
+source: "Mahi_Tacos_Mango_Lime_Salsa.pdf"
 ---
 # Sous Vide Mahi Tacos with Mango-Lime Salsa
 

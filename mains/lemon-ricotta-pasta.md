@@ -1,6 +1,7 @@
 ---
 label: Lemon Ricotta Pasta
 order: 700
+source: "Two Peas and Their Pod (mains.pdf)"
 ---
 # Lemon Ricotta Pasta
 

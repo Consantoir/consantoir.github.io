@@ -1,6 +1,7 @@
 ---
 label: Sirloin Steak Guide
 order: 500
+source: "Printed guide (mains.pdf)"
 ---
 # Top Sirloin Steak with Garlic Balsamic Pan Sauce
 

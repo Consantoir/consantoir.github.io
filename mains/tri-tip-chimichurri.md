@@ -1,6 +1,7 @@
 ---
 label: Tri-Tip with Chimichurri
 order: 900
+source: "Bon Appetit printout with handwritten edits (mains.pdf)"
 ---
 # Tri-Tip with Chimichurri
 

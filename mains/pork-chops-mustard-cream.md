@@ -1,6 +1,7 @@
 ---
 label: Pork Chops with Mustard Cream Sauce
 order: 600
+source: "Food & Wine (mains.pdf)"
 ---
 # Pork Chops with Mustard Cream Sauce
 

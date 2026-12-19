@@ -1,6 +1,7 @@
 ---
 label: Jason Asano's Lemonade
 order: 800
+source: "BigOven; He Who Fights with Monsters Book 4 by Shirtaloon"
 ---
 # Jason Asano's Lemonade
 

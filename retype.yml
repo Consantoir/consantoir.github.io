@@ -1,5 +1,10 @@
 input: .
 output: .retype
+exclude:
+  - "CLAUDE.md"
+  - "project-context/"
+  - "scripts/"
+  - "recipe-inbox/"
 url: https://consantoir.github.io/ # Add your website here
 branding:
   title: Conor's Favorite Recipes

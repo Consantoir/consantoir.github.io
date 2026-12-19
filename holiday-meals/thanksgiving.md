@@ -1,6 +1,7 @@
 ---
 label: Thanksgiving
 order: 900
+source: "Owner's Word doc"
 ---
 # Thanksgiving
 

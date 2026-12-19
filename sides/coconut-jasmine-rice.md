@@ -1,6 +1,7 @@
 ---
 label: Coconut Jasmine Rice
 order: 600
+source: "Coconut_Jasmine_Rice.pdf"
 ---
 # Instant Pot Coconut Jasmine Rice
 

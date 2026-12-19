@@ -1,10 +1,11 @@
 ---
 label: Bacon-Wrapped Dates
-order: 940
+order: 900
+source: "Christmas Eve Appetizer Recipes.pdf"
 ---
 # Goat Cheese Bacon-Wrapped Dates with Maple-Balsamic Glaze
 
-[!badge text="Party Starter" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Soy-Free" variant="secondary"] [!badge text="Makes 30" variant="info"] [!badge text="Make Ahead" variant="warning"] [!badge text="~50 min" variant="warning"]
+[!badge text="Appetizer" variant="primary"] [!badge text="Gluten-Free" variant="info"] [!badge text="Soy-Free" variant="secondary"] [!badge text="Party Starter" variant="success"] [!badge text="Makes 30" variant="info"] [!badge text="Make Ahead" variant="warning"] [!badge text="~50 min" variant="warning"]
 
 A Christmas Eve appetizer: sweet Medjool dates stuffed with thyme goat cheese, wrapped in crispy bacon, and brushed with a sticky maple-balsamic glaze. Serves 10.
 

@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(retype build *)",
+      "Bash(retype start *)",
+      "Bash(python scripts/inventory.py)",
+      "Bash(python3 scripts/inventory.py)",
+      "Bash(git status)",
+      "Bash(git status *)",
+      "Bash(git diff)",
+      "Bash(git diff *)",
+      "Bash(git log)",
+      "Bash(git log *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git mv *)",
+      "Bash(git push origin main)",
+      "Bash(gh run list *)",
+      "Bash(gh run watch *)",
+      "Bash(gh run view *)"
+    ]
+  }
+}

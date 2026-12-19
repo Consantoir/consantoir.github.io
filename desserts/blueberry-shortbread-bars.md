@@ -1,6 +1,7 @@
 ---
 label: Blueberry Shortbread Bars
 order: 700
+source: "Allrecipes, Chef John"
 ---
 # Blueberry Shortbread Bars
 

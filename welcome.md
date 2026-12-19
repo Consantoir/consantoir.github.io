@@ -30,6 +30,7 @@ Each recipe is tagged with badges to help you quickly find what fits your needs.
 
 | Badge | Meaning |
 |-------|---------|
+| [!badge text="Appetizer" variant="primary"] | Bite-sized starters and party food |
 | [!badge text="Main Course" variant="contrast"] | The centerpiece of the meal |
 | [!badge text="Complete Meal" variant="success"] | Main + sides all in one recipe |
 | [!badge text="Side" variant="ghost"] | A supporting dish |

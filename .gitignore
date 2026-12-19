@@ -1,2 +1,5 @@
 .retype/
 retype.manifest
+
+# Drop folder for incoming recipe files (may hold personal scans); never commit
+recipe-inbox/

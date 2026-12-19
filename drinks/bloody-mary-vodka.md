@@ -1,6 +1,7 @@
 ---
 label: Sous Vide Bloody Mary Vodka
 order: 900
+source: "Anova, Emily Farris & Jeff Akin (drinks.pdf)"
 ---
 # Sous Vide Bloody Mary Vodka
 

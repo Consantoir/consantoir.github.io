@@ -1,6 +1,7 @@
 ---
 label: Miso-Ginger Mahi Bowls
 order: 450
+source: "Mahi_Miso_Ginger_Rice_Bowls.pdf"
 ---
 # Miso-Ginger Glazed Mahi Rice Bowls
 

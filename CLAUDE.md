@@ -1,0 +1,144 @@
+# Conor's Favorite Recipes — maintenance guide
+
+A personal recipe site built with [Retype](https://retype.com) (Markdown → static site) and served by GitHub Pages at https://consantoir.github.io/.
+
+## How publishing works
+
+- Edit Markdown on `main` and push. `.github/workflows/retype-action.yml` builds the site and force-updates the `retype` branch (`branch: retype`, `update-branch: true` — both required, or the action creates throwaway branches).
+- GitHub Pages serves the `retype` branch from `/`. A second run, "pages build and deployment", follows automatically.
+- Never edit the `retype` branch by hand. `.retype/` and `retype.manifest` are build output and are gitignored.
+- Check a deploy: `gh run list --repo Consantoir/consantoir.github.io --limit 2`
+
+## How the owner requests recipes
+
+The usual request looks like: *"New recipe in `recipe-inbox/` — add it to Mains. Changes: double the garlic."*
+
+- New source files (PDF scans, Word docs, screenshots) go in **`recipe-inbox/`** at the repo root. Look there first. Don't browse `Downloads/`: it holds unrelated personal documents. If a file was attached or pathed directly in chat, use that.
+- After a recipe from the inbox is published, move its source file to `recipe-inbox/done/`.
+- `recipe-inbox/` is gitignored and excluded from the site. Never commit its contents.
+- If the request doesn't name a section, suggest one and confirm before writing.
+
+## Workflow the owner expects
+
+1. Add or change recipes locally.
+2. Run `python scripts/inventory.py`. It regenerates `project-context/03-recipe-inventory.md` and fails if any recipe is missing a `source:`, a badge line, or a link from its section's `index.md`, or if a cross-link is broken. Fix anything it reports.
+3. Run the local preview (`retype start --port 5007`, then http://localhost:5007/) and give the owner the link.
+4. **Do not push until the owner says "publish"** (or similar). Batch related changes into one commit.
+5. Before publishing, run a clean build and confirm 0 errors / 0 warnings:
+   `retype build --output <scratch dir>` (live-reload errors about `*.md.tmp.*` files are harmless races).
+6. After pushing, confirm both Actions runs succeed, then update the "Current state" section of `project-context/05-history-and-current-state.md` and add a line to its history.
+
+## Where this runs
+
+- Set up on the owner's Windows PC: Retype CLI (`retype`), GitHub CLI (`gh`, logged in as the repo owner), Python 3.12 with `pypdfium2` in the user site-packages. Commands here assume Git Bash.
+- A cloud session or another machine won't have these. Install Retype (`npm install -g retypeapp` or `dotnet tool install retypeapp --global`) and `pip install pypdfium2`, and push through the session's GitHub access instead of `gh`. The Windows paths in the PDF section won't apply. `recipe-inbox/` is local only, so ask the owner to attach source files directly.
+
+## Project context files
+
+`project-context/` holds the files the Claude Project uses: `01-project-instructions.md` (standing rules), `03-recipe-inventory.md` (generated, never edit by hand), `04-recipe-template.md`, and `05-history-and-current-state.md` (keep current). This file (`CLAUDE.md`) is the single source of truth for how the site works; don't copy it into `project-context/`.
+
+## Site structure
+
+Each folder is a nav section; its `index.md` is the landing page. Higher `order:` = higher in the sidebar.
+
+| Order | Folder | Section |
+|---|---|---|
+| 1000 | `welcome.md` | Welcome (home page + badge legend) |
+| 950 | `holiday-meals/` | Holiday Meals (Christmas, Thanksgiving) |
+| 900 | `appetizers/` | Appetizers |
+| 850 | `mains/` | Mains |
+| 800 | `quick-dinners/` | Quick Dinners |
+| 550 | `soups/` | Soups |
+| 525 | `sides/` | Sides |
+| 500 | `drinks/` | Drinks |
+| 450 | `desserts/` | Desserts |
+
+Pitfalls already hit:
+- `layout: page` in front matter hides a page from the sidebar. Don't use it.
+- A root `README.md` silently replaces `welcome.md` as the home page. Don't add one.
+- `CLAUDE.md`, `project-context/`, `scripts/` and `recipe-inbox/` are listed under `exclude:` in `retype.yml` so they aren't published. Only `recipe-inbox/` is gitignored; the rest are committed.
+
+## Adding a recipe
+
+1. Create `<section>/<kebab-name>.md` with front matter `label:` (short sidebar name), `order:` (position within the section), and `source:` (where it came from: site/author and the source filename, plus "owner's changes" if any). `source:` is never published; it feeds the inventory.
+2. Add a `[!ref Full Title](file.md)` line to that section's `index.md`.
+3. When moving a recipe, use `git mv`, update both landing pages, and fix any relative links (e.g. the coconut rice ↔ mahi bowls cross-links). Moving changes the page URL; tell the owner.
+4. New section: new folder + `index.md` with `label`, `order`, `icon`, a badge line, a one-line blurb, and a "Recipes in This Section" list. Add it to the table above.
+5. Run `python scripts/inventory.py`.
+
+### Page template
+
+```markdown
+---
+label: Short Name
+order: 900
+source: "Site or author (filename.pdf)"
+---
+# Full Recipe Title
+
+[course badge] [dietary badges] [Serves N] [other at-a-glance badges] [~time]
+
+One- or two-sentence description. *Source credit if there is one.*
+
+---
+
+## Ingredients
+
++++ Group Name
+- item
++++ Another Group
+- item
++++
+
+---
+
+## Instructions
+
+1. **Short verb phrase** — what to do, with **key temps and times** bolded.
+
+---
+
+!!!tip Title
+Advice from the source's notes.
+!!!
+```
+
+- Use tabs (`+++`) for ingredient groups. Multi-dish pages (holiday meals, sous vide tri-tip) use collapsibles (`==- Title` … `===`) with Ingredients/Instructions tabs inside.
+- Turn every note in the source into a callout: `!!!warning` (things that go wrong / plan-ahead), `!!!tip` (technique), `!!!info` (swaps, background), `!!!success` (storage, finishing touches).
+- Plain, direct wording. Keep the source's quantities; if the source is inconsistent, ask the owner rather than guessing.
+
+## Badges
+
+Every recipe's first badge line goes: **course → dietary → servings/yield → other → time.** Use these exact strings (the legend on `welcome.md` must list every course and dietary badge in use — update it when adding one):
+
+| Kind | Badge |
+|---|---|
+| Course | `Appetizer` primary · `Main Course` contrast · `Complete Meal` success · `Side` ghost · `Soup` primary · `Sauce` ghost · `Drink` primary · `Dessert` danger |
+| Dietary | `Vegan` success · `Vegetarian` success · `Dairy-Free` success · `Gluten-Free` info · `Soy-Free` secondary |
+| At a glance | `Serves N` / `Makes N` info · `~N min` warning · `Make Ahead` warning · `Make Ahead & Freeze` success · `Air Fryer` warning · `Sous Vide` warning · `Party Starter` success |
+
+Syntax: `[!badge text="Gluten-Free" variant="info"]`. Use full labels, never "GF"/"DF".
+
+Dietary tagging rules:
+- Tag only when **every** ingredient qualifies. Processed items (soy sauce, Worcestershire, mayo, panko, store-bought crust, candied nuts) usually block Gluten-Free and/or Soy-Free.
+- Recipes tagged Gluten-Free that use broth/stock get a `!!!warning Keeping it gluten-free` callout to buy a broth labeled gluten-free.
+- "Dairy-free butter" often contains soy — Thanksgiving has a soy-free callout for this.
+- Owner decision: no note about animal rennet in cheese on Vegetarian recipes.
+
+## Owner preferences captured so far
+
+- Sous vide tri-tip: 20–24 hours at 131°F (not the 4 hours in the source).
+- Esquites: 3 cans fire-roasted corn, 2 pinches salt/pepper, ½ tsp ancho, 2 small shallots, 4 oz cotija.
+- Pickled deviled eggs: doubled pickling brine; candied bacon broken into shards on top.
+- Jason Asano's Lemonade credits *He Who Fights with Monsters* by Shirtaloon (Book 4).
+- Thanksgiving page has no cooking timeline (removed on request).
+- Footer year is dynamic via `{{ year }}` in `retype.yml`.
+
+## Extracting recipes from PDFs (Windows machine)
+
+Source files come from `recipe-inbox/` (see above). Many PDFs are scans with no text layer. Render pages to a scratch/temp folder, not into the repo.
+
+- `pypdfium2` lives in the user site-packages: `sys.path.insert(0, 'C:/Users/coach/AppData/Roaming/Python/Python312/site-packages')`.
+- Try `page.get_textpage().get_text_range()` first; if empty, render with `page.render(scale=2).to_pil().save(...)` and read the PNG visually. Include handwritten notes — they're the owner's edits.
+- Set `PYTHONIOENCODING=utf-8` when printing (fractions and emoji crash the cp1252 console). Note `python -I` ignores that variable, so avoid printing non-ASCII under `-I`.
+- A harmless `failed to delete '.git/worktrees/retype-clean': Permission denied` warning appears on commits; ignore it.

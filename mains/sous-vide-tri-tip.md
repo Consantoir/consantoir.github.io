@@ -1,6 +1,7 @@
 ---
 label: Sous Vide Tri-Tip
 order: 850
+source: "Meal-plan printout (mains.pdf); cook time changed to 20-24 hr by owner"
 ---
 # Sous Vide Tri-Tip with Horseradish Cream Sauce
 

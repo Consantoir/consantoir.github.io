@@ -1,6 +1,7 @@
 ---
 label: Thai Noodle Salad
 order: 700
+source: "sides.pdf"
 ---
 # Thai-Inspired Noodle Salad
 
