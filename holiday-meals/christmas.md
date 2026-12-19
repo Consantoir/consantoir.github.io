@@ -4,9 +4,13 @@ order: 950
 ---
 # Christmas Dinner
 
-[!badge text="Dairy-Free" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Serves 6–8" variant="secondary"]
+[!badge text="Complete Meal" variant="success"] [!badge text="Dairy-Free" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Serves 6–8" variant="info"]
 
 A full Christmas feast — herb-seared beef tenderloin, all the sides, and two dessert options.
+
+!!!warning Keeping it gluten-free
+Some broths contain gluten. If you use broth for the mashed potatoes, pick one labeled gluten-free.
+!!!
 
 ---
 
@@ -84,7 +88,7 @@ This sauce can be made up to 2 days in advance — it actually gets better as th
 
 ==- 🍮 GF + DF Yorkshire Puddings
 
-[!badge text="Side" variant="ghost"] [!badge text="GF" variant="info"] [!badge text="DF" variant="success"]
+[!badge text="Side" variant="ghost"] [!badge text="Gluten-Free" variant="info"] [!badge text="Dairy-Free" variant="success"]
 
 +++ Ingredients
 - 1 cup GF 1:1 flour
@@ -151,7 +155,7 @@ Opening the oven during baking will cause the Yorkshire puddings to deflate. Set
 
 ==- 🍎 Spiced Apple Crumble
 
-[!badge text="Dessert" variant="danger"] [!badge text="GF" variant="info"] [!badge text="DF" variant="success"]
+[!badge text="Dessert" variant="danger"] [!badge text="Gluten-Free" variant="info"] [!badge text="Dairy-Free" variant="success"]
 
 +++ Ingredients
 **Filling**
@@ -177,7 +181,7 @@ Opening the oven during baking will cause the Yorkshire puddings to deflate. Set
 
 ==- 🍷 Poached Pears in Spiced Merlot
 
-[!badge text="Dessert" variant="danger"] [!badge text="GF" variant="info"] [!badge text="DF" variant="success"] [!badge text="Elegant" variant="ghost"]
+[!badge text="Dessert" variant="danger"] [!badge text="Gluten-Free" variant="info"] [!badge text="Dairy-Free" variant="success"] [!badge text="Elegant" variant="ghost"]
 
 +++ Ingredients
 - 6 pears, peeled with stems intact

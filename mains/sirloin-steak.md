@@ -4,7 +4,7 @@ order: 500
 ---
 # Top Sirloin Steak with Garlic Balsamic Pan Sauce
 
-[!badge text="Serves 2–4" variant="info"] [!badge text="~30 min + marinate" variant="warning"]
+[!badge text="Main Course" variant="contrast"] [!badge text="Serves 2–4" variant="info"] [!badge text="~30 min + marinate" variant="warning"]
 
 A complete guide — marinade, pan sauce, and perfect searing technique — for a top sirloin that punches way above its price point.
 

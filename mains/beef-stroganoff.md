@@ -4,7 +4,7 @@ order: 800
 ---
 # Chef John's Classic Beef Stroganoff
 
-[!badge text="Serves 8" variant="info"] [!badge text="~1 hr 45 min" variant="warning"]
+[!badge text="Main Course" variant="contrast"] [!badge text="Serves 8" variant="info"] [!badge text="~1 hr 45 min" variant="warning"]
 
 A fairly lean version of the classic — just enough sauce to coat every noodle. Call for more cream if it suits your taste. Satisfying and deeply savory.
 

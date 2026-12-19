@@ -33,6 +33,8 @@ Each recipe is tagged with badges to help you quickly find what fits your needs.
 | [!badge text="Main Course" variant="contrast"] | The centerpiece of the meal |
 | [!badge text="Complete Meal" variant="success"] | Main + sides all in one recipe |
 | [!badge text="Side" variant="ghost"] | A supporting dish |
+| [!badge text="Soup" variant="primary"] | Soups and stews |
+| [!badge text="Drink" variant="primary"] | Cocktails, infusions, and other drinks |
 | [!badge text="Sauce" variant="ghost"] | A sauce, dip, or condiment |
 | [!badge text="Dessert" variant="danger"] | Sweet finish |
 | [!badge text="Party Starter" variant="success"] | Great for crowds and gatherings |

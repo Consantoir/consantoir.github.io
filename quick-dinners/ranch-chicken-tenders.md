@@ -4,7 +4,7 @@ order: 800
 ---
 # Crispy Ranch Chicken Tenders
 
-[!badge text="Serves 4" variant="info"] [!badge text="~30 min" variant="warning"] [!badge text="Make Ahead & Freeze" variant="success"]
+[!badge text="Main Course" variant="contrast"] [!badge text="Serves 4" variant="info"] [!badge text="~30 min" variant="warning"] [!badge text="Make Ahead & Freeze" variant="success"]
 
 Baked chicken tenders with a crunchy panko crust and punchy ranch flavor. Diabetic-friendly, Kosher, and low-fat — without skimping on crunch.
 

@@ -4,7 +4,7 @@ order: 800
 ---
 # Esquites (Mexican Street Corn Salad)
 
-[!badge text="Serves 4–6" variant="info"] [!badge text="Vegetarian" variant="success"] [!badge text="~30 min" variant="warning"]
+[!badge text="Side" variant="ghost"] [!badge text="Vegetarian" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Serves 4–6" variant="info"] [!badge text="~30 min" variant="warning"]
 
 The off-the-cob version of elotes — all the flavor, much easier to eat.
 

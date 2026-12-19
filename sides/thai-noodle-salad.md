@@ -4,7 +4,7 @@ order: 700
 ---
 # Thai-Inspired Noodle Salad
 
-[!badge text="Serves 8" variant="info"] [!badge text="Vegan" variant="success"] [!badge text="Make Ahead" variant="warning"]
+[!badge text="Side" variant="ghost"] [!badge text="Vegan" variant="success"] [!badge text="Dairy-Free" variant="success"] [!badge text="Serves 8" variant="info"] [!badge text="Make Ahead" variant="warning"]
 
 Cold soba noodles in a punchy sesame-lime dressing with carrots and peanuts.
 Gets better the longer it sits.

@@ -4,7 +4,7 @@ order: 800
 ---
 # Instant Pot Butternut Squash Soup
 
-[!badge text="Serves 4–8" variant="info"] [!badge text="Vegetarian" variant="success"] [!badge text="45 min" variant="warning"]
+[!badge text="Soup" variant="primary"] [!badge text="Vegetarian" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Serves 4–8" variant="info"] [!badge text="45 min" variant="warning"]
 
 Get the flavor of a slow-simmered squash soup in half the time using an Instant Pot.
 
@@ -49,6 +49,10 @@ Get the flavor of a slow-simmered squash soup in half the time using an Instant 
 5. **Serve** — ladle into bowls and top with a dollop of sour cream or yogurt, a drizzle of olive oil, and pan-fried mushrooms if using.
 
 ---
+
+!!!warning Keeping it gluten-free
+Some broths contain gluten. Use a vegetable broth labeled gluten-free.
+!!!
 
 !!!tip Texture control
 For a thinner soup, add more broth a splash at a time after blending. For extra richness, stir in an additional tablespoon of butter just before serving.

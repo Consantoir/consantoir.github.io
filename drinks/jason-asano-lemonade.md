@@ -4,7 +4,7 @@ order: 800
 ---
 # Jason Asano's Lemonade
 
-[!badge text="Makes ~6 cups" variant="info"] [!badge text="Vegan" variant="success"] [!badge text="Make Ahead" variant="warning"]
+[!badge text="Drink" variant="primary"] [!badge text="Vegan" variant="success"] [!badge text="Dairy-Free" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Soy-Free" variant="secondary"] [!badge text="Makes ~6 cups" variant="info"] [!badge text="Make Ahead" variant="warning"]
 
 Old-school lemonade built on a lemon-zest sugar (oleo saccharum) that pulls every bit of oil out of the peel. Bright, intensely lemony, and worth the wait.
 

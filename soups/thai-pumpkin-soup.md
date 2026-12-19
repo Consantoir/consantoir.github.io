@@ -4,7 +4,7 @@ order: 900
 ---
 # Thai Pumpkin Soup with Coconut Milk
 
-[!badge text="Serves 6" variant="info"] [!badge text="Vegan" variant="success"] [!badge text="50 min" variant="warning"]
+[!badge text="Soup" variant="primary"] [!badge text="Vegan" variant="success"] [!badge text="Dairy-Free" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Serves 6" variant="info"] [!badge text="50 min" variant="warning"]
 
 The ultimate winter warmer. Serve this fragrant soup with a swirl of coconut milk and fresh cilantro for a fantastic spiced vegan pumpkin soup.
 

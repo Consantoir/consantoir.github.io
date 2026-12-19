@@ -4,7 +4,7 @@ order: 700
 ---
 # Lemon Ricotta Pasta
 
-[!badge text="Serves 6" variant="info"] [!badge text="Vegetarian" variant="success"] [!badge text="30 min" variant="warning"]
+[!badge text="Main Course" variant="contrast"] [!badge text="Vegetarian" variant="success"] [!badge text="Soy-Free" variant="secondary"] [!badge text="Serves 6" variant="info"] [!badge text="30 min" variant="warning"]
 
 Pasta made with spinach, garlic, shallot, lemon, and a simple creamy ricotta sauce. Serve with Parmesan cheese and fresh basil for the perfect pasta dinner.
 
