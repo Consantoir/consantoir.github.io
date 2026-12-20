@@ -1,6 +1,6 @@
 ---
 label: Recipe Index
-order: 975
+order: 400
 icon: search
 ---
 # Recipe Index

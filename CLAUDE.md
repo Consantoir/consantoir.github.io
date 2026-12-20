@@ -44,7 +44,6 @@ Each folder is a nav section; its `index.md` is the landing page. Higher `order:
 | Order | Folder | Section |
 |---|---|---|
 | 1000 | `welcome.md` | Welcome (home page + badge legend) |
-| 975 | `recipe-index.md` | Recipe Index (every recipe, searchable by name and tag; table is generated) |
 | 950 | `holiday-meals/` | Holiday Meals (Christmas, Thanksgiving) |
 | 900 | `appetizers/` | Appetizers |
 | 850 | `mains/` | Mains |
@@ -53,6 +52,7 @@ Each folder is a nav section; its `index.md` is the landing page. Higher `order:
 | 525 | `sides/` | Sides |
 | 500 | `drinks/` | Drinks |
 | 450 | `desserts/` | Desserts |
+| 400 | `recipe-index.md` | Recipe Index, last in the sidebar (every recipe, searchable by name and tag; table is generated) |
 
 Pitfalls already hit:
 - `layout: page` in front matter hides a page from the sidebar. Don't use it.
@@ -110,6 +110,11 @@ Advice from the source's notes.
 - Plain, direct wording. Keep the source's quantities; if the source is inconsistent, ask the owner rather than guessing.
 
 ## Tags and search
+
+**Owner rule: every recipe must appear in the Recipe Index, and every tag must be searchable.**
+- New recipe: give it a badge line, run `python scripts/inventory.py --fix-tags`, and check it shows up in the `recipe-index.md` table and in `assets/recipe-data.js`. Commit both generated files with the recipe.
+- New tag: a badge only becomes a searchable tag if it's in `TAG_BADGES` in `scripts/inventory.py`. When adding a new course, dietary or at-a-glance badge, add it there (and to the badge table below and the `welcome.md` legend), then run `--fix-tags` so it reaches every recipe's `tags:`, the Recipe Index chips, and the sidebar/header tag pickers.
+- Keep the Recipe Index at the bottom of the sidebar: its `order:` must stay lower than every section's (currently 400; Desserts is 450).
 
 - Each recipe's `tags:` front matter mirrors the tag-worthy badges on its first badge line: every course and dietary badge, plus `Make Ahead`, `Make Ahead & Freeze`, `Air Fryer`, `Sous Vide` and `Party Starter` (list in `TAG_BADGES` in `scripts/inventory.py`). Servings and times are not tags. Badges are the source of truth; `inventory.py --fix-tags` syncs them, and plain `inventory.py` fails on a mismatch. Retype builds `/tags/<tag>/` pages from them.
 - Tag search is custom JS loaded on every page by `_includes/head.html`: `assets/recipe-search.js` + `.css` (hand-written) and `assets/recipe-data.js` (generated). It adds a tag picker to the sidebar Filter box (picking a tag swaps the sidebar to matching recipes until cleared), to the header Search popup (picking a tag opens the Recipe Index filtered to it), and the search box + tag chips on `recipe-index.md`.
