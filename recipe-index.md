@@ -1,0 +1,40 @@
+# Recipe Index
+
+[!badge text="Every Recipe" variant="info"] [!badge text="Search by Tag" variant="success"]
+
+Every recipe on the site in one list. Type to search by name, section, or tag, or pick tags below to narrow it down. Picking more than one tag shows recipes that have all of them.
+
+<div id="recipe-index-filter" class="rx-index" hidden>
+  <input id="recipe-index-search" class="rx-index-input" type="search" placeholder="Search recipes or tags…" autocomplete="off" aria-label="Search recipes or tags">
+  <div id="recipe-index-tags" class="rx-chips" role="group" aria-label="Filter by tag"></div>
+  <p id="recipe-index-count" class="rx-count" aria-live="polite"></p>
+</div>
+
+| Recipe | Section | Time | Tags |
+|---|---|---|---|
+| [Blueberry Peach Crumble (9x13)](desserts/blueberry-peach-crumble.md) | Desserts | ~1 hr 15 min | Dessert · Vegetarian · Soy-Free |
+| [Blueberry Shortbread Bars](desserts/blueberry-shortbread-bars.md) | Desserts | ~1 hr | Dessert · Vegetarian · Soy-Free |
+| [Bourbon Apple Pie](desserts/bourbon-apple-pie.md) | Desserts | ~1 hr 30 min | Dessert · Vegetarian |
+| [Cheesecake Lemon Bars](desserts/lemon-cheesecake-bars.md) | Desserts | ~1 hr 15 min | Dessert · Vegetarian · Soy-Free |
+| [Chef John's Classic Beef Stroganoff](mains/beef-stroganoff.md) | Mains | ~1 hr 45 min | Main Course |
+| [Christmas Dinner](holiday-meals/christmas.md) | Holiday Meals |  | Complete Meal · Dairy-Free · Gluten-Free |
+| [Crispy Parmesan–Panko Air Fryer Pork Chops](quick-dinners/pork-chops.md) | Quick Dinners | ~15 min | Main Course · Air Fryer |
+| [Crispy Ranch Chicken Tenders](quick-dinners/ranch-chicken-tenders.md) | Quick Dinners | ~30 min | Main Course · Make Ahead & Freeze |
+| [Endive Cups with Pear, Pomegranate & Spiced Cranberry-Orange Drizzle](appetizers/endive-cups.md) | Appetizers | ~50 min | Appetizer · Vegan · Dairy-Free · Gluten-Free · Party Starter · Make Ahead |
+| [Esquites (Mexican Street Corn Salad)](sides/esquites.md) | Sides | ~30 min | Side · Vegetarian · Gluten-Free |
+| [Goat Cheese Bacon-Wrapped Dates with Maple-Balsamic Glaze](appetizers/bacon-wrapped-dates.md) | Appetizers | ~50 min | Appetizer · Gluten-Free · Soy-Free · Party Starter · Make Ahead |
+| [Instant Pot Butternut Squash Soup](soups/butternut-squash-soup.md) | Soups | 45 min | Soup · Vegetarian · Gluten-Free |
+| [Instant Pot Coconut Jasmine Rice](sides/coconut-jasmine-rice.md) | Sides | ~35 min | Side · Vegan · Dairy-Free · Gluten-Free · Soy-Free |
+| [Jason Asano's Lemonade](drinks/jason-asano-lemonade.md) | Drinks |  | Drink · Vegan · Dairy-Free · Gluten-Free · Soy-Free · Make Ahead |
+| [Lemon Ricotta Pasta](mains/lemon-ricotta-pasta.md) | Mains | 30 min | Main Course · Vegetarian · Soy-Free |
+| [Miso-Ginger Glazed Mahi Rice Bowls](mains/mahi-miso-ginger-bowls.md) | Mains | ~1 hr 30 min | Main Course · Dairy-Free · Sous Vide |
+| [Pickled Deviled Eggs with Candied Bacon Shards](appetizers/deviled-eggs-candied-bacon.md) | Appetizers |  | Appetizer · Gluten-Free · Dairy-Free · Party Starter · Make Ahead |
+| [Pork Chops with Mustard Cream Sauce](mains/pork-chops-mustard-cream.md) | Mains | ~30 min | Main Course · Gluten-Free |
+| [Sous Vide Bloody Mary Vodka](drinks/bloody-mary-vodka.md) | Drinks | ~3 hr + overnight | Drink · Vegan · Dairy-Free · Gluten-Free · Soy-Free · Make Ahead |
+| [Sous Vide Mahi Tacos with Mango-Lime Salsa](mains/mahi-tacos.md) | Mains | ~1 hr 30 min | Main Course · Gluten-Free · Dairy-Free · Soy-Free · Sous Vide |
+| [Sous Vide Tri-Tip with Horseradish Cream Sauce](mains/sous-vide-tri-tip.md) | Mains |  | Gluten-Free · Soy-Free · Sous Vide · Complete Meal |
+| [Thai Pumpkin Soup with Coconut Milk](soups/thai-pumpkin-soup.md) | Soups | 50 min | Soup · Vegan · Dairy-Free · Gluten-Free |
+| [Thai-Inspired Noodle Salad](sides/thai-noodle-salad.md) | Sides |  | Side · Vegan · Dairy-Free · Make Ahead |
+| [Thanksgiving](holiday-meals/thanksgiving.md) | Holiday Meals |  | Complete Meal · Dairy-Free · Gluten-Free · Soy-Free |
+| [Top Sirloin Steak with Garlic Balsamic Pan Sauce](mains/sirloin-steak.md) | Mains | ~30 min + marinate | Main Course |
+| [Tri-Tip with Chimichurri](mains/tri-tip-chimichurri.md) | Mains | ~45 min + rest | Main Course · Gluten-Free · Dairy-Free · Soy-Free |
