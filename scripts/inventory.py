@@ -190,6 +190,13 @@ def main():
     OUT.write_text("\n".join(out), encoding="utf-8")
     print(f"Wrote {OUT.relative_to(ROOT)}: {len(sections)} sections, {total} recipes.")
     write_recipe_index(index_rows, problems)
+    # Owner rule: the Recipe Index stays at the bottom of the sidebar.
+    if INDEX_PAGE.exists():
+        idx_order = order_of(front_matter(INDEX_PAGE.read_text(encoding="utf-8")))
+        lowest = min((s[0] for s in sections), default=idx_order + 1)
+        if idx_order >= lowest:
+            problems.append(f"recipe-index.md: order {idx_order} must be lower than every section "
+                            f"(lowest is {lowest}) so it stays last in the sidebar")
     if problems:
         print("Problems:")
         for p in problems:

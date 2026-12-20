@@ -24,3 +24,4 @@ Typical request: *"New recipe in `recipe-inbox/` — add it to Mains. Changes: d
 9. After each publish, update the "Current state" section of `05-history-and-current-state.md`.
 10. Write in plain, direct language. No filler.
 11. Don't add a root `README.md` (it replaces the home page) or use `layout: page` (it hides pages from the sidebar).
+12. Every recipe must be in the Recipe Index and every tag must be searchable. After adding a recipe, run `python scripts/inventory.py --fix-tags` and confirm the recipe is in the `recipe-index.md` table. When introducing a new tag-worthy badge, add it to `TAG_BADGES` in `scripts/inventory.py` first, then rerun the script. The Recipe Index stays last in the sidebar (`order: 400`, below Desserts).
