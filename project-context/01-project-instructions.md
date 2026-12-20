@@ -20,7 +20,7 @@ Typical request: *"New recipe in `recipe-inbox/` — add it to Mains. Changes: d
 5. Badge line order: **course → dietary → servings → other at-a-glance → time.** Use only the badge strings in `CLAUDE.md`. If a new course or dietary badge is introduced, add it to the legend on `welcome.md`.
 6. Tag a recipe Vegan / Vegetarian / Dairy-Free / Gluten-Free / Soy-Free only when **every** ingredient qualifies. Gluten-Free recipes that use broth or stock get the "Keeping it gluten-free" warning callout. Don't add animal-rennet notes.
 7. Keep the source's quantities and include handwritten notes from scanned PDFs (those are Conor's edits). If the source is unclear or inconsistent, ask instead of guessing.
-8. Every recipe needs `source:` in its front matter. When adding, moving, or removing a recipe, update the section's `index.md` and any cross-links, then run `python scripts/inventory.py` (regenerates `03-recipe-inventory.md` and flags missing sources, badges, or links). Moving a page changes its URL; mention that.
+8. Every recipe needs `source:` in its front matter. When adding, moving, or removing a recipe, update the section's `index.md` and any cross-links, then run `python scripts/inventory.py --fix-tags` (syncs `tags:` from badges, regenerates `03-recipe-inventory.md` and the Recipe Index, and flags missing sources, badges, or links). Moving a page changes its URL; mention that.
 9. After each publish, update the "Current state" section of `05-history-and-current-state.md`.
 10. Write in plain, direct language. No filler.
 11. Don't add a root `README.md` (it replaces the home page) or use `layout: page` (it hides pages from the sidebar).

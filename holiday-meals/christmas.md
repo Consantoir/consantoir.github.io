@@ -1,6 +1,7 @@
 ---
 label: Christmas Dinner
 order: 950
+tags: ["Complete Meal", "Dairy-Free", "Gluten-Free"]
 source: "Owner's Word doc"
 ---
 # Christmas Dinner

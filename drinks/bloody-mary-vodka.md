@@ -1,6 +1,7 @@
 ---
 label: Sous Vide Bloody Mary Vodka
 order: 900
+tags: ["Drink", "Vegan", "Dairy-Free", "Gluten-Free", "Soy-Free", "Make Ahead"]
 source: "Anova, Emily Farris & Jeff Akin (drinks.pdf)"
 ---
 # Sous Vide Bloody Mary Vodka

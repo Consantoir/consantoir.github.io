@@ -6,6 +6,7 @@
 ---
 label: Short Sidebar Name
 order: 900
+tags: ["Main Course", "Gluten-Free", "Make Ahead"]
 source: "Site or author (filename.pdf); owner's changes if any"
 ---
 # Full Recipe Title

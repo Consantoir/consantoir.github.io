@@ -1,6 +1,7 @@
 ---
 label: Lemon Ricotta Pasta
 order: 700
+tags: ["Main Course", "Vegetarian", "Soy-Free"]
 source: "Two Peas and Their Pod (mains.pdf)"
 ---
 # Lemon Ricotta Pasta

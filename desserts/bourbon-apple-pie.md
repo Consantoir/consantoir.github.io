@@ -1,6 +1,7 @@
 ---
 label: Bourbon Apple Pie
 order: 900
+tags: ["Dessert", "Vegetarian"]
 source: "Food.com, Poorogies"
 ---
 # Bourbon Apple Pie

@@ -1,6 +1,7 @@
 ---
 label: Air Fryer Pork Chops
 order: 850
+tags: ["Main Course", "Air Fryer"]
 source: "Owner's Word doc"
 ---
 # Crispy Parmesan–Panko Air Fryer Pork Chops

@@ -1,6 +1,7 @@
 ---
 label: Thanksgiving
 order: 900
+tags: ["Complete Meal", "Dairy-Free", "Gluten-Free", "Soy-Free"]
 source: "Owner's Word doc"
 ---
 # Thanksgiving
