@@ -1,6 +1,7 @@
 ---
 label: Bacon-Wrapped Dates
 order: 900
+tags: ["Appetizer", "Gluten-Free", "Soy-Free", "Party Starter", "Make Ahead"]
 source: "Christmas Eve Appetizer Recipes.pdf"
 ---
 # Goat Cheese Bacon-Wrapped Dates with Maple-Balsamic Glaze

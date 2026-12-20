@@ -1,6 +1,7 @@
 ---
 label: Pickled Deviled Eggs & Candied Bacon
 order: 800
+tags: ["Appetizer", "Gluten-Free", "Dairy-Free", "Party Starter", "Make Ahead"]
 source: "sides.pdf (scan with handwritten notes) + owner's changes"
 ---
 # Pickled Deviled Eggs with Candied Bacon Shards

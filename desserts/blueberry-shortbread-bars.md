@@ -1,6 +1,7 @@
 ---
 label: Blueberry Shortbread Bars
 order: 700
+tags: ["Dessert", "Vegetarian", "Soy-Free"]
 source: "Allrecipes, Chef John"
 ---
 # Blueberry Shortbread Bars

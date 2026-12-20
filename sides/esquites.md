@@ -1,6 +1,7 @@
 ---
 label: Esquites
 order: 800
+tags: ["Side", "Vegetarian", "Gluten-Free"]
 source: "sides.pdf + owner's corrections"
 ---
 # Esquites (Mexican Street Corn Salad)

@@ -1,6 +1,7 @@
 ---
 label: Cheesecake Lemon Bars
 order: 800
+tags: ["Dessert", "Vegetarian", "Soy-Free"]
 source: "Allrecipes"
 ---
 # Cheesecake Lemon Bars

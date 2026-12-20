@@ -1,6 +1,7 @@
 ---
 label: Thai Noodle Salad
 order: 700
+tags: ["Side", "Vegan", "Dairy-Free", "Make Ahead"]
 source: "sides.pdf"
 ---
 # Thai-Inspired Noodle Salad

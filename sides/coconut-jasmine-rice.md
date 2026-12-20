@@ -1,6 +1,7 @@
 ---
 label: Coconut Jasmine Rice
 order: 600
+tags: ["Side", "Vegan", "Dairy-Free", "Gluten-Free", "Soy-Free"]
 source: "Coconut_Jasmine_Rice.pdf"
 ---
 # Instant Pot Coconut Jasmine Rice

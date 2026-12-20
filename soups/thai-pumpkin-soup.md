@@ -1,6 +1,7 @@
 ---
 label: Thai Pumpkin Soup
 order: 900
+tags: ["Soup", "Vegan", "Dairy-Free", "Gluten-Free"]
 source: "Oh My Veggies printout (Soups.pdf)"
 ---
 # Thai Pumpkin Soup with Coconut Milk

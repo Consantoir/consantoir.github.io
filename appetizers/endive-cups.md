@@ -1,6 +1,7 @@
 ---
 label: Endive Cups
 order: 850
+tags: ["Appetizer", "Vegan", "Dairy-Free", "Gluten-Free", "Party Starter", "Make Ahead"]
 source: "Christmas Eve Appetizer Recipes.pdf"
 ---
 # Endive Cups with Pear, Pomegranate & Spiced Cranberry-Orange Drizzle

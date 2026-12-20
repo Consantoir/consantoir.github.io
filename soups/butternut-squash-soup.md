@@ -1,6 +1,7 @@
 ---
 label: Instant Pot Butternut Squash Soup
 order: 800
+tags: ["Soup", "Vegetarian", "Gluten-Free"]
 source: "Food Network Kitchen (Soups.pdf); scan mostly illegible, recipe reconstructed - verify"
 ---
 # Instant Pot Butternut Squash Soup

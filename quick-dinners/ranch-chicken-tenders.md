@@ -1,6 +1,7 @@
 ---
 label: Ranch Chicken Tenders
 order: 800
+tags: ["Main Course", "Make Ahead & Freeze"]
 source: "ranch chicken.pdf (by Tracy)"
 ---
 # Crispy Ranch Chicken Tenders

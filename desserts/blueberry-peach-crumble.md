@@ -1,6 +1,7 @@
 ---
 label: Blueberry Peach Crumble
 order: 600
+tags: ["Dessert", "Vegetarian", "Soy-Free"]
 source: "Blueberry_Peach_Crumble_9x13.pdf"
 ---
 # Blueberry Peach Crumble (9x13)

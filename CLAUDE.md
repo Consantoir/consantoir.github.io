@@ -21,7 +21,7 @@ The usual request looks like: *"New recipe in `recipe-inbox/` — add it to Main
 ## Workflow the owner expects
 
 1. Add or change recipes locally.
-2. Run `python scripts/inventory.py`. It regenerates `project-context/03-recipe-inventory.md` and fails if any recipe is missing a `source:`, a badge line, or a link from its section's `index.md`, or if a cross-link is broken. Fix anything it reports.
+2. Run `python scripts/inventory.py`. It regenerates `project-context/03-recipe-inventory.md`, the Recipe Index table and `assets/recipe-data.js`, and fails if any recipe is missing a `source:`, a badge line, or a link from its section's `index.md`, if its `tags:` don't match its badges, or if a cross-link is broken. Fix anything it reports (`--fix-tags` rewrites every `tags:` line from the badges).
 3. Run the local preview (`retype start --port 5007`, then http://localhost:5007/) and give the owner the link.
 4. **Do not push until the owner says "publish"** (or similar). Batch related changes into one commit.
 5. Before publishing, run a clean build and confirm 0 errors / 0 warnings:
@@ -44,6 +44,7 @@ Each folder is a nav section; its `index.md` is the landing page. Higher `order:
 | Order | Folder | Section |
 |---|---|---|
 | 1000 | `welcome.md` | Welcome (home page + badge legend) |
+| 975 | `recipe-index.md` | Recipe Index (every recipe, searchable by name and tag; table is generated) |
 | 950 | `holiday-meals/` | Holiday Meals (Christmas, Thanksgiving) |
 | 900 | `appetizers/` | Appetizers |
 | 850 | `mains/` | Mains |
@@ -60,7 +61,7 @@ Pitfalls already hit:
 
 ## Adding a recipe
 
-1. Create `<section>/<kebab-name>.md` with front matter `label:` (short sidebar name), `order:` (position within the section), and `source:` (where it came from: site/author and the source filename, plus "owner's changes" if any). `source:` is never published; it feeds the inventory.
+1. Create `<section>/<kebab-name>.md` with front matter `label:` (short sidebar name), `order:` (position within the section), `tags:` (fill in by running `python scripts/inventory.py --fix-tags` after writing the badge line), and `source:` (where it came from: site/author and the source filename, plus "owner's changes" if any). `source:` is never published; it feeds the inventory.
 2. Add a `[!ref Full Title](file.md)` line to that section's `index.md`.
 3. When moving a recipe, use `git mv`, update both landing pages, and fix any relative links (e.g. the coconut rice ↔ mahi bowls cross-links). Moving changes the page URL; tell the owner.
 4. New section: new folder + `index.md` with `label`, `order`, `icon`, a badge line, a one-line blurb, and a "Recipes in This Section" list. Add it to the table above.
@@ -72,6 +73,7 @@ Pitfalls already hit:
 ---
 label: Short Name
 order: 900
+tags: ["Main Course", "Gluten-Free"]
 source: "Site or author (filename.pdf)"
 ---
 # Full Recipe Title
@@ -106,6 +108,13 @@ Advice from the source's notes.
 - Use tabs (`+++`) for ingredient groups. Multi-dish pages (holiday meals, sous vide tri-tip) use collapsibles (`==- Title` … `===`) with Ingredients/Instructions tabs inside.
 - Turn every note in the source into a callout: `!!!warning` (things that go wrong / plan-ahead), `!!!tip` (technique), `!!!info` (swaps, background), `!!!success` (storage, finishing touches).
 - Plain, direct wording. Keep the source's quantities; if the source is inconsistent, ask the owner rather than guessing.
+
+## Tags and search
+
+- Each recipe's `tags:` front matter mirrors the tag-worthy badges on its first badge line: every course and dietary badge, plus `Make Ahead`, `Make Ahead & Freeze`, `Air Fryer`, `Sous Vide` and `Party Starter` (list in `TAG_BADGES` in `scripts/inventory.py`). Servings and times are not tags. Badges are the source of truth; `inventory.py --fix-tags` syncs them, and plain `inventory.py` fails on a mismatch. Retype builds `/tags/<tag>/` pages from them.
+- Tag search is custom JS loaded on every page by `_includes/head.html`: `assets/recipe-search.js` + `.css` (hand-written) and `assets/recipe-data.js` (generated). It adds a tag picker to the sidebar Filter box (picking a tag swaps the sidebar to matching recipes until cleared), to the header Search popup (picking a tag opens the Recipe Index filtered to it), and the search box + tag chips on `recipe-index.md`.
+- `recipe-index.md`: the table between `<!-- index:start -->` and `<!-- index:end -->` is generated; edit the text above it freely. Index URLs take `?tags=gluten-free,vegan&q=text`.
+- Retype re-renders page content after load and drops event listeners, so the index page JS listens at the document level. Keep it that way.
 
 ## Badges
 
