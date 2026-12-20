@@ -3,7 +3,6 @@
 > Welcome to Conor's Favorite Recipes!
 
 - [Conor's Favorite Recipes](https://consantoir.github.io/welcome.md): Conor's Favorite Recipes
-- [Recipe Index](https://consantoir.github.io/recipe-index.md): Every recipe on the site in one list. Type to search by name, section, or tag, or pick tags below to narrow it down. Picking more than one tag shows recipes that have all of them.
 - [Holiday Meals](https://consantoir.github.io/holiday-meals/index.md): Full holiday spreads built for the table — every dish planned, every recipe tested. The Christmas and Thanksgiving dinners are dairy-free and gluten-free without sacrificing anything.
 - [Appetizers](https://consantoir.github.io/appetizers/index.md): Bite-sized starters for parties, holidays, and anything else that calls for a platter.
 - [Mains](https://consantoir.github.io/mains/index.md): The centerpiece of the meal — steaks, pasta, stroganoff, and more.
@@ -12,6 +11,7 @@
 - [Sides](https://consantoir.github.io/sides/index.md): Dishes that hold their own — whether alongside a main or as the whole spread.
 - [Drinks](https://consantoir.github.io/drinks/index.md): Recipes worth raising a glass to.
 - [Desserts](https://consantoir.github.io/desserts/index.md): Pies, bars, and crumbles for the sweet finish.
+- [Recipe Index](https://consantoir.github.io/recipe-index.md): Every recipe on the site in one list. Type to search by name, section, or tag, or pick tags below to narrow it down. Picking more than one tag shows recipes that have all of them.
 
 ## Holiday Meals
 
