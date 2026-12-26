@@ -17,3 +17,33 @@ links:
     link: https://retype.com/guides/getting-started/
 footer:
   copyright: "&copy; {{ year }} Conor Jeffries. All rights reserved."
+
+# Retype Pro features. The live build unlocks them with the RETYPE_KEY repo secret;
+# "start: pro: true" turns on the Pro preview for local "retype start".
+start:
+  pro: true
+
+# Main colors (Deep teal). Grays and badge colors are in assets/theme.css.
+theme:
+  base:
+    base-color: "#23606e"
+    base-bg: "#f9f8f2"
+    base-link: "#1d5563"
+    heading-text: "#17363f"
+  dark:
+    base-color: "#7fb8c4"
+    base-bg: "#141c1f"
+    base-link: "#8fc5d0"
+    heading-text: "#e8f2f3"
+
+breadcrumb:
+  enabled: true
+  home: Home
+
+toc:
+  depth: 2-3
+  label: On this page
+
+backlinks:
+  enabled: true
+  title: See also
