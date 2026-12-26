@@ -50,10 +50,6 @@ Parsnips, celeriac, and garlic steamed in the Instant Pot, then blended with thy
 A high-speed blender can make the purée gluey.
 !!!
 
-!!!warning Keeping it gluten-free
-Some stocks and broths contain gluten. If you use chicken stock, pick one labeled gluten-free.
-!!!
-
 !!!success Make ahead
 Keeps up to 2 days in the fridge.
 !!!

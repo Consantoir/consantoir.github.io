@@ -45,10 +45,6 @@ Browned cremini mushrooms simmered with ruby port, stock, and fresh cranberries,
 
 ---
 
-!!!warning Keeping it gluten-free
-Some stocks and broths contain gluten. Use one labeled gluten-free.
-!!!
-
 !!!info Which port
 - **Ruby port (best fit):** fruity and bright, and it goes well with the cranberries.
 - **Tawny port:** works too, with a nuttier, more caramel-like flavor. An inexpensive bottle is fine.
