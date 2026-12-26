@@ -1,0 +1,29 @@
+name: Publish forwarding pages
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # GitHub Pages serves the retype branch, a name left over from when the recipe site was built here.
+      - run: |
+          python3 build.py "$RUNNER_TEMP/site"
+          git fetch --depth 1 origin retype
+          git checkout -B retype FETCH_HEAD
+          git rm -rq .
+          cp -a "$RUNNER_TEMP/site/." .
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Publish forwarding pages"
+          git push origin retype
