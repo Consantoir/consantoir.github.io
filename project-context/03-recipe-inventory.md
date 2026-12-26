@@ -9,14 +9,20 @@ Home page with the badge legend. Must list every course and dietary badge used b
 
 ## Holiday Meals — `holiday-meals/` (order 950, icon `gift`)
 
+_No recipes yet._
+
+## Christmas Dinner — `holiday-meals/christmas/` (order 950, icon `gift`)
+
 | File | Order | Title | Badges | Source |
 |---|---|---|---|---|
-| `christmas.md` | 950 | Christmas Dinner | Complete Meal, Dairy-Free, Gluten-Free, Serves 6–8 | Owner's Word doc |
-| `thanksgiving.md` | 900 | Thanksgiving | Complete Meal, Dairy-Free, Gluten-Free, Soy-Free | Owner's Word doc |
-
-`christmas.md` dishes: Herb-Garlic Beef Tenderloin; Dairy-Free Horseradish Cream; Instant Pot Garlic Mashed Potatoes; GF + DF Yorkshire Puddings; Maple-Thyme Carrots; Pomegranate Balsamic Brussels Sprouts; Spiced Apple Crumble; Poached Pears in Spiced Merlot
-
-`thanksgiving.md` dishes: Maple-Dijon Spiral Ham; Instant Pot Mashed Potatoes; Gluten-Free Gravy; Mashed Yams with Marshmallows; Balsamic Roasted Brussels Sprouts; Herbed Roasted Carrots
+| `herb-garlic-beef-tenderloin.md` | 900 | Herb-Garlic Beef Tenderloin | Main Course, Dairy-Free, Gluten-Free, Soy-Free | Owner's Word doc |
+| `dairy-free-horseradish-cream.md` | 800 | Dairy-Free Horseradish Cream | Sauce, Vegan, Dairy-Free, Gluten-Free, Make Ahead | Owner's Word doc |
+| `garlic-mashed-potatoes.md` | 700 | Instant Pot Garlic Mashed Potatoes | Side, Dairy-Free, Gluten-Free | Owner's Word doc |
+| `yorkshire-puddings.md` | 600 | Gluten-Free and Dairy-Free Yorkshire Puddings | Side, Dairy-Free, Gluten-Free | Owner's Word doc |
+| `maple-thyme-carrots.md` | 500 | Maple-Thyme Carrots | Side, Vegan, Dairy-Free, Gluten-Free, Soy-Free | Owner's Word doc |
+| `pomegranate-balsamic-brussels-sprouts.md` | 400 | Pomegranate Balsamic Brussels Sprouts | Side, Dairy-Free, Gluten-Free, Soy-Free | Owner's Word doc |
+| `spiced-apple-crumble.md` | 300 | Spiced Apple Crumble | Dessert, Vegan, Dairy-Free, Gluten-Free | Owner's Word doc |
+| `poached-pears-merlot.md` | 200 | Poached Pears in Spiced Merlot | Dessert, Vegetarian, Dairy-Free, Gluten-Free, Soy-Free, Make Ahead, Elegant | Owner's Word doc |
 
 ## Christmas Dinner for Two — `holiday-meals/christmas-dinner-for-two/` (order 940, icon `gift`)
 
@@ -26,6 +32,17 @@ Home page with the badge legend. Must list every course and dietary badge used b
 | `port-cranberry-mushroom-sauce.md` | 800 | Port-Cranberry Mushroom Sauce | Sauce, Gluten-Free, Serves 6, Makes ~1½ cups, Make Ahead, ~25 min | Owner's PDF (Christmas Tri-Tip Dinner Recipes.pdf) |
 | `brussels-sprouts-pancetta.md` | 700 | Sheet-Pan Brussels Sprouts with Pancetta and Pomegranate-Balsamic Glaze | Side, Dairy-Free, Gluten-Free, Soy-Free, Serves 6, Air Fryer, ~40 min | Owner's PDF (Christmas Tri-Tip Dinner Recipes.pdf) |
 | `parsnip-celeriac-puree.md` | 600 | Brown Butter Parsnip and Celeriac Purée | Side, Gluten-Free, Serves 6, Makes ~4 cups, Make Ahead, ~35 min | Owner's PDF (Christmas Tri-Tip Dinner Recipes.pdf) |
+
+## Thanksgiving — `holiday-meals/thanksgiving/` (order 900, icon `gift`)
+
+| File | Order | Title | Badges | Source |
+|---|---|---|---|---|
+| `maple-dijon-spiral-ham.md` | 900 | Maple-Dijon Spiral Ham | Main Course, Dairy-Free, Gluten-Free, Soy-Free | Owner's Word doc |
+| `instant-pot-mashed-potatoes.md` | 800 | Instant Pot Mashed Potatoes | Side, Dairy-Free, Gluten-Free, Soy-Free | Owner's Word doc |
+| `gluten-free-gravy.md` | 700 | Gluten-Free Gravy | Sauce, Dairy-Free, Gluten-Free, Soy-Free | Owner's Word doc |
+| `mashed-yams-marshmallows.md` | 600 | Mashed Yams with Marshmallows | Side, Vegan, Dairy-Free, Gluten-Free, Soy-Free | Owner's Word doc |
+| `balsamic-roasted-brussels-sprouts.md` | 500 | Balsamic Roasted Brussels Sprouts | Side, Vegan, Dairy-Free, Gluten-Free, Soy-Free | Owner's Word doc |
+| `herbed-roasted-carrots.md` | 400 | Herbed Roasted Carrots | Side, Vegan, Dairy-Free, Gluten-Free, Soy-Free | Owner's Word doc |
 
 ## Appetizers — `appetizers/` (order 900, icon `star`)
 
@@ -94,5 +111,6 @@ Home page with the badge legend. Must list every course and dietary badge used b
 
 - `holiday-meals/christmas-dinner-for-two/port-cranberry-mushroom-sauce.md` → `sous-vide-prime-tri-tip.md`
 - `holiday-meals/christmas-dinner-for-two/sous-vide-prime-tri-tip.md` → `port-cranberry-mushroom-sauce.md`
+- `holiday-meals/christmas/dairy-free-horseradish-cream.md` → `herb-garlic-beef-tenderloin.md`
 - `mains/mahi-miso-ginger-bowls.md` → `../sides/coconut-jasmine-rice.md`
 - `sides/coconut-jasmine-rice.md` → `../mains/mahi-miso-ginger-bowls.md`

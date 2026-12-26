@@ -65,7 +65,9 @@ Rules:
 - Every note from the source becomes a callout. Don't drop notes.
 - Credit the source in italics under the description when there is one.
 
-## Multi-dish page (holiday meals, complete meals)
+## Multi-dish page (complete meals)
+
+Holiday menus don't use this. Each one is a subsection of `holiday-meals/` with one page per dish.
 
 ```markdown
 ==- 🥩 Dish Name — timing hint

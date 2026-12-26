@@ -1,6 +1,6 @@
 # History, decisions, and current state
 
-## Current state (2026-12-20)
+## Current state (2026-12-26)
 
 **Live:** everything through `51646e5` (PR #11, "Add searchable Recipe Index and tag search", merged and deployed 2026-12-20, both Actions runs green).
 
@@ -9,7 +9,9 @@ What that PR added:
 - `tags:` front matter on every recipe, synced from badges (`inventory.py --fix-tags`); Retype builds `/tags/<tag>/` pages.
 - Tag picker in the sidebar Filter box and header Search popup (`_includes/head.html`, `assets/recipe-search.js`/`.css`, generated `assets/recipe-data.js`).
 
-**Pending review (2026-12-26):** Christmas Dinner for Two, a subsection of Holiday Meals with four recipes. Not published until the owner merges it.
+Also live: Christmas Dinner for Two (PR #14, merged and deployed 2026-12-26).
+
+**Pending review (2026-12-26, PR #15):** Christmas and Thanksgiving split into one page per dish to match Christmas Dinner for Two.
 
 ## How the site got here
 
@@ -28,7 +30,8 @@ What that PR added:
 13. **Maintenance setup:** CLAUDE.md, project-context files (02 dropped as a duplicate of CLAUDE.md), `source:` front matter, `scripts/inventory.py`, `recipe-inbox/`, project permission allowlist, checkout@v4. Published together with item 12.
 14. **Repo README** added at `.github/README.md` (not the root, which would hijack the home page).
 15. **Recipe Index and tag search** (PR #11): searchable index page, `tags:` on every recipe, tag picker in the sidebar Filter and header Search.
-16. **Christmas Dinner for Two** added as the first subsection (`holiday-meals/christmas-dinner-for-two/`), from the owner's PDF. `inventory.py` now handles one level of nested sections.
+16. **Christmas Dinner for Two** added to Holiday Meals from the owner's PDF, as a subsection with one page per dish (PR #14). `inventory.py` handles one level of nested sections.
+17. **Christmas and Thanksgiving split** into the same layout (PR #15), so every holiday dish has its own tags and Recipe Index entry.
 
 ## Decisions Conor made
 
@@ -41,12 +44,13 @@ What that PR added:
 - Lemonade page credits *He Who Fights with Monsters* by Shirtaloon (Book 4).
 - No animal-rennet notes on Vegetarian recipes.
 - Section is spelled "Appetizers".
+- All holiday menus use the same layout: a subsection with one page per dish, so each dish is in the Recipe Index.
 - Christmas Dinner for Two: recipes stay at 6 servings, with a note that the menu is made with leftovers in mind. Tri-tip uses 3 rosemary sprigs (2 in the bag, 1 in the sear).
 
 ## Known soft spots
 
 - `soups/butternut-squash-soup.md`: the source scan was mostly unreadable, so the recipe was reconstructed from the visible parts and the standard Food Network version. Verify against the original if Conor has it.
-- `holiday-meals/christmas-dinner-for-two/parsnip-celeriac-puree.md`: the "~35 min" total is an estimate (source gives no total).
+- `holiday-meals/christmas-dinner-for-two/parsnip-celeriac-puree.md`: the purée's "~35 min" total is an estimate (source gives no total).
 - `desserts/blueberry-shortbread-bars.md`: source says "½ teaspoon ice water, or more if needed". Kept as written.
 - The "Makes ~6 cups" yield on the lemonade is an estimate (source said "1 recipe").
 - The workflow's `retypeapp/action-build` and `action-github-pages` steps are pinned to `@latest`; if a deploy breaks after a Retype release, check there first.

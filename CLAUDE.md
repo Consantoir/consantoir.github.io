@@ -44,8 +44,10 @@ Each folder is a nav section; its `index.md` is the landing page. Higher `order:
 | Order | Folder | Section |
 |---|---|---|
 | 1000 | `welcome.md` | Welcome (home page + badge legend) |
-| 950 | `holiday-meals/` | Holiday Meals (Christmas, Thanksgiving) |
-| 940 *(within Holiday Meals)* | `holiday-meals/christmas-dinner-for-two/` | Christmas Dinner for Two (subsection, one page per recipe) |
+| 950 | `holiday-meals/` | Holiday Meals (one subsection per menu) |
+| 950 *(within Holiday Meals)* | `holiday-meals/christmas/` | Christmas Dinner (subsection, one page per dish) |
+| 940 *(within Holiday Meals)* | `holiday-meals/christmas-dinner-for-two/` | Christmas Dinner for Two (subsection, one page per dish) |
+| 900 *(within Holiday Meals)* | `holiday-meals/thanksgiving/` | Thanksgiving (subsection, one page per dish) |
 | 900 | `appetizers/` | Appetizers |
 | 850 | `mains/` | Mains |
 | 800 | `quick-dinners/` | Quick Dinners |
@@ -106,7 +108,7 @@ Advice from the source's notes.
 !!!
 ```
 
-- Use tabs (`+++`) for ingredient groups. Multi-dish pages (holiday meals, sous vide tri-tip) use collapsibles (`==- Title` … `===`) with Ingredients/Instructions tabs inside.
+- Use tabs (`+++`) for ingredient groups. Holiday menus are subsections with one page per dish, so every dish has its own tags and Recipe Index entry. The one multi-dish page (sous vide tri-tip) uses collapsibles (`==- Title` … `===`) with Ingredients/Instructions tabs inside.
 - Turn every note in the source into a callout: `!!!warning` (things that go wrong / plan-ahead), `!!!tip` (technique), `!!!info` (swaps, background), `!!!success` (storage, finishing touches).
 - Plain, direct wording. Keep the source's quantities; if the source is inconsistent, ask the owner rather than guessing.
 
@@ -137,7 +139,7 @@ Syntax: `[!badge text="Gluten-Free" variant="info"]`. Use full labels, never "GF
 Dietary tagging rules:
 - Tag only when **every** ingredient qualifies. Processed items (soy sauce, Worcestershire, mayo, panko, store-bought crust, candied nuts) usually block Gluten-Free and/or Soy-Free.
 - Recipes tagged Gluten-Free that use broth/stock get a `!!!warning Keeping it gluten-free` callout to buy a broth labeled gluten-free.
-- "Dairy-free butter" often contains soy — Thanksgiving has a soy-free callout for this.
+- "Dairy-free butter" often contains soy — the Thanksgiving pages have a soy-free callout for this.
 - Owner decision: no note about animal rennet in cheese on Vegetarian recipes.
 
 ## Owner preferences captured so far

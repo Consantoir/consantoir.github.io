@@ -5,7 +5,7 @@ icon: gift
 ---
 # Christmas Dinner for Two
 
-[!badge text="Gluten-Free" variant="info"] [!badge text="Sous Vide" variant="warning"]
+[!badge text="Complete Meal" variant="success"] [!badge text="Gluten-Free" variant="info"] [!badge text="Serves 6" variant="info"] [!badge text="Sous Vide" variant="warning"]
 
 Sous vide prime tri-tip with a port-cranberry mushroom sauce and two sides.
 

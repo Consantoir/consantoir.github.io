@@ -9,17 +9,17 @@ window.RECIPE_DATA = {
   {
    "name": "Main Course",
    "slug": "main-course",
-   "count": 10
+   "count": 12
   },
   {
    "name": "Complete Meal",
    "slug": "complete-meal",
-   "count": 3
+   "count": 1
   },
   {
    "name": "Side",
    "slug": "side",
-   "count": 5
+   "count": 13
   },
   {
    "name": "Soup",
@@ -29,7 +29,7 @@ window.RECIPE_DATA = {
   {
    "name": "Sauce",
    "slug": "sauce",
-   "count": 1
+   "count": 3
   },
   {
    "name": "Drink",
@@ -39,37 +39,37 @@ window.RECIPE_DATA = {
   {
    "name": "Dessert",
    "slug": "dessert",
-   "count": 4
+   "count": 6
   },
   {
    "name": "Vegan",
    "slug": "vegan",
-   "count": 6
+   "count": 12
   },
   {
    "name": "Vegetarian",
    "slug": "vegetarian",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Dairy-Free",
    "slug": "dairy-free",
-   "count": 13
+   "count": 25
   },
   {
    "name": "Gluten-Free",
    "slug": "gluten-free",
-   "count": 19
+   "count": 31
   },
   {
    "name": "Soy-Free",
    "slug": "soy-free",
-   "count": 14
+   "count": 23
   },
   {
    "name": "Make Ahead",
    "slug": "make-ahead",
-   "count": 9
+   "count": 11
   },
   {
    "name": "Make Ahead & Freeze",
@@ -93,6 +93,19 @@ window.RECIPE_DATA = {
   }
  ],
  "recipes": [
+  {
+   "title": "Balsamic Roasted Brussels Sprouts",
+   "url": "/holiday-meals/thanksgiving/balsamic-roasted-brussels-sprouts/",
+   "section": "Thanksgiving",
+   "time": "",
+   "tags": [
+    "Side",
+    "Vegan",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free"
+   ]
+  },
   {
    "title": "Blueberry Peach Crumble (9x13)",
    "url": "/desserts/blueberry-peach-crumble/",
@@ -157,17 +170,6 @@ window.RECIPE_DATA = {
    ]
   },
   {
-   "title": "Christmas Dinner",
-   "url": "/holiday-meals/christmas/",
-   "section": "Holiday Meals",
-   "time": "",
-   "tags": [
-    "Complete Meal",
-    "Dairy-Free",
-    "Gluten-Free"
-   ]
-  },
-  {
    "title": "Crispy Parmesan–Panko Air Fryer Pork Chops",
    "url": "/quick-dinners/pork-chops/",
    "section": "Quick Dinners",
@@ -185,6 +187,19 @@ window.RECIPE_DATA = {
    "tags": [
     "Main Course",
     "Make Ahead & Freeze"
+   ]
+  },
+  {
+   "title": "Dairy-Free Horseradish Cream",
+   "url": "/holiday-meals/christmas/dairy-free-horseradish-cream/",
+   "section": "Christmas Dinner",
+   "time": "",
+   "tags": [
+    "Sauce",
+    "Vegan",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Make Ahead"
    ]
   },
   {
@@ -213,6 +228,29 @@ window.RECIPE_DATA = {
    ]
   },
   {
+   "title": "Gluten-Free and Dairy-Free Yorkshire Puddings",
+   "url": "/holiday-meals/christmas/yorkshire-puddings/",
+   "section": "Christmas Dinner",
+   "time": "",
+   "tags": [
+    "Side",
+    "Dairy-Free",
+    "Gluten-Free"
+   ]
+  },
+  {
+   "title": "Gluten-Free Gravy",
+   "url": "/holiday-meals/thanksgiving/gluten-free-gravy/",
+   "section": "Thanksgiving",
+   "time": "",
+   "tags": [
+    "Sauce",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free"
+   ]
+  },
+  {
    "title": "Goat Cheese Bacon-Wrapped Dates with Maple-Balsamic Glaze",
    "url": "/appetizers/bacon-wrapped-dates/",
    "section": "Appetizers",
@@ -223,6 +261,31 @@ window.RECIPE_DATA = {
     "Soy-Free",
     "Party Starter",
     "Make Ahead"
+   ]
+  },
+  {
+   "title": "Herb-Garlic Beef Tenderloin",
+   "url": "/holiday-meals/christmas/herb-garlic-beef-tenderloin/",
+   "section": "Christmas Dinner",
+   "time": "",
+   "tags": [
+    "Main Course",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free"
+   ]
+  },
+  {
+   "title": "Herbed Roasted Carrots",
+   "url": "/holiday-meals/thanksgiving/herbed-roasted-carrots/",
+   "section": "Thanksgiving",
+   "time": "",
+   "tags": [
+    "Side",
+    "Vegan",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free"
    ]
   },
   {
@@ -244,6 +307,29 @@ window.RECIPE_DATA = {
    "tags": [
     "Side",
     "Vegan",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free"
+   ]
+  },
+  {
+   "title": "Instant Pot Garlic Mashed Potatoes",
+   "url": "/holiday-meals/christmas/garlic-mashed-potatoes/",
+   "section": "Christmas Dinner",
+   "time": "",
+   "tags": [
+    "Side",
+    "Dairy-Free",
+    "Gluten-Free"
+   ]
+  },
+  {
+   "title": "Instant Pot Mashed Potatoes",
+   "url": "/holiday-meals/thanksgiving/instant-pot-mashed-potatoes/",
+   "section": "Thanksgiving",
+   "time": "",
+   "tags": [
+    "Side",
     "Dairy-Free",
     "Gluten-Free",
     "Soy-Free"
@@ -275,6 +361,44 @@ window.RECIPE_DATA = {
    ]
   },
   {
+   "title": "Maple-Dijon Spiral Ham",
+   "url": "/holiday-meals/thanksgiving/maple-dijon-spiral-ham/",
+   "section": "Thanksgiving",
+   "time": "",
+   "tags": [
+    "Main Course",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free"
+   ]
+  },
+  {
+   "title": "Maple-Thyme Carrots",
+   "url": "/holiday-meals/christmas/maple-thyme-carrots/",
+   "section": "Christmas Dinner",
+   "time": "",
+   "tags": [
+    "Side",
+    "Vegan",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free"
+   ]
+  },
+  {
+   "title": "Mashed Yams with Marshmallows",
+   "url": "/holiday-meals/thanksgiving/mashed-yams-marshmallows/",
+   "section": "Thanksgiving",
+   "time": "",
+   "tags": [
+    "Side",
+    "Vegan",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free"
+   ]
+  },
+  {
    "title": "Miso-Ginger Glazed Mahi Rice Bowls",
    "url": "/mains/mahi-miso-ginger-bowls/",
    "section": "Mains",
@@ -296,6 +420,32 @@ window.RECIPE_DATA = {
     "Dairy-Free",
     "Party Starter",
     "Make Ahead"
+   ]
+  },
+  {
+   "title": "Poached Pears in Spiced Merlot",
+   "url": "/holiday-meals/christmas/poached-pears-merlot/",
+   "section": "Christmas Dinner",
+   "time": "",
+   "tags": [
+    "Dessert",
+    "Vegetarian",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free",
+    "Make Ahead"
+   ]
+  },
+  {
+   "title": "Pomegranate Balsamic Brussels Sprouts",
+   "url": "/holiday-meals/christmas/pomegranate-balsamic-brussels-sprouts/",
+   "section": "Christmas Dinner",
+   "time": "",
+   "tags": [
+    "Side",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free"
    ]
   },
   {
@@ -385,6 +535,18 @@ window.RECIPE_DATA = {
    ]
   },
   {
+   "title": "Spiced Apple Crumble",
+   "url": "/holiday-meals/christmas/spiced-apple-crumble/",
+   "section": "Christmas Dinner",
+   "time": "",
+   "tags": [
+    "Dessert",
+    "Vegan",
+    "Dairy-Free",
+    "Gluten-Free"
+   ]
+  },
+  {
    "title": "Thai Pumpkin Soup with Coconut Milk",
    "url": "/soups/thai-pumpkin-soup/",
    "section": "Soups",
@@ -406,18 +568,6 @@ window.RECIPE_DATA = {
     "Vegan",
     "Dairy-Free",
     "Make Ahead"
-   ]
-  },
-  {
-   "title": "Thanksgiving",
-   "url": "/holiday-meals/thanksgiving/",
-   "section": "Holiday Meals",
-   "time": "",
-   "tags": [
-    "Complete Meal",
-    "Dairy-Free",
-    "Gluten-Free",
-    "Soy-Free"
    ]
   },
   {
