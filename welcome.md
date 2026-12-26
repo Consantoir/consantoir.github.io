@@ -8,15 +8,15 @@ order: 1000
 
 Feasts from Arktos' Kitchen
 
-## Welcome to My Recipe Collection
+## Recipes from the Road
 
 I am Arktos. I like a good fight, good food, and good ale. I walked many roads and found all three. When a tavern fed me well, I asked for the recipe. When the cook said no, I asked louder. Now I have many recipes to share. Sit. Eat. Grab an ale.
 
 ---
 
-## Recipe Legend
+## Reading the Menu
 
-Each recipe is tagged with badges to help you quickly find what fits your needs.
+Every recipe has badges. Badges tell you what is in the food, so you can find your supper fast.
 
 ### Dietary
 
