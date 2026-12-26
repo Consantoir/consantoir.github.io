@@ -15,7 +15,17 @@
 
 ## Holiday Meals
 
-- [Christmas Dinner](https://consantoir.github.io/holiday-meals/christmas.md): A full Christmas feast — herb-seared beef tenderloin, all the sides, and two dessert options.
+### Christmas Dinner
+
+- [Christmas Dinner](https://consantoir.github.io/holiday-meals/christmas/index.md): A full Christmas feast — herb-seared beef tenderloin, all the sides, and two dessert options.
+- [Herb-Garlic Beef Tenderloin](https://consantoir.github.io/holiday-meals/christmas/herb-garlic-beef-tenderloin.md): Beef tenderloin coated in an herb and garlic rub, rested overnight, then seared and roasted.
+- [Dairy-Free Horseradish Cream](https://consantoir.github.io/holiday-meals/christmas/dairy-free-horseradish-cream.md): A chilled horseradish sauce made with coconut cream. Serve it with the Herb-Garlic Beef Tenderloin.
+- [Instant Pot Garlic Mashed Potatoes](https://consantoir.github.io/holiday-meals/christmas/garlic-mashed-potatoes.md): Yukon Gold potatoes cooked in the Instant Pot and mashed with roasted garlic.
+- [Gluten-Free and Dairy-Free Yorkshire Puddings](https://consantoir.github.io/holiday-meals/christmas/yorkshire-puddings.md): Yorkshire puddings baked in hot beef drippings, made with gluten-free flour and dairy-free milk.
+- [Maple-Thyme Carrots](https://consantoir.github.io/holiday-meals/christmas/maple-thyme-carrots.md): Carrots roasted with maple syrup and fresh thyme until caramelized.
+- [Pomegranate Balsamic Brussels Sprouts](https://consantoir.github.io/holiday-meals/christmas/pomegranate-balsamic-brussels-sprouts.md): Roasted Brussels sprouts tossed in a pomegranate-balsamic glaze, with optional bacon.
+- [Spiced Apple Crumble](https://consantoir.github.io/holiday-meals/christmas/spiced-apple-crumble.md): Cinnamon apples baked under an oat and almond flour crumble.
+- [Poached Pears in Spiced Merlot](https://consantoir.github.io/holiday-meals/christmas/poached-pears-merlot.md): Whole pears poached in Merlot with cinnamon, star anise, cloves, and orange peel.
 
 ### Christmas Dinner for Two
 
@@ -24,7 +34,16 @@
 - [Port-Cranberry Mushroom Sauce](https://consantoir.github.io/holiday-meals/christmas-dinner-for-two/port-cranberry-mushroom-sauce.md): Browned cremini mushrooms simmered with ruby port, stock, and fresh cranberries, then finished with butter. Made for the Sous Vide Prime Tri-Tip.
 - [Sheet-Pan Brussels Sprouts with Pancetta and Pomegranate-Balsamic Glaze](https://consantoir.github.io/holiday-meals/christmas-dinner-for-two/brussels-sprouts-pancetta.md): Brussels sprouts roasted in pancetta fat until deeply browned, then tossed with a pomegranate-balsamic glaze and topped with crisp pancetta and pomegranate arils.
 - [Brown Butter Parsnip and Celeriac Purée](https://consantoir.github.io/holiday-meals/christmas-dinner-for-two/parsnip-celeriac-puree.md): Parsnips, celeriac, and garlic steamed in the Instant Pot, then blended with thyme brown butter and warm cream until silky.
-- [Thanksgiving](https://consantoir.github.io/holiday-meals/thanksgiving.md): A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-free.
+
+### Thanksgiving
+
+- [Thanksgiving](https://consantoir.github.io/holiday-meals/thanksgiving/index.md): A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-free.
+- [Maple-Dijon Spiral Ham](https://consantoir.github.io/holiday-meals/thanksgiving/maple-dijon-spiral-ham.md): Spiral-sliced ham baked under foil, then brushed with a maple-Dijon glaze.
+- [Instant Pot Mashed Potatoes](https://consantoir.github.io/holiday-meals/thanksgiving/instant-pot-mashed-potatoes.md): Smooth dairy-free mashed potatoes made in the Instant Pot.
+- [Gluten-Free Gravy](https://consantoir.github.io/holiday-meals/thanksgiving/gluten-free-gravy.md): A quick stovetop gravy thickened with gluten-free flour.
+- [Mashed Yams with Marshmallows](https://consantoir.github.io/holiday-meals/thanksgiving/mashed-yams-marshmallows.md): Maple-sweetened mashed yams baked under vegan marshmallows.
+- [Balsamic Roasted Brussels Sprouts](https://consantoir.github.io/holiday-meals/thanksgiving/balsamic-roasted-brussels-sprouts.md): Roasted Brussels sprouts drizzled with a balsamic-maple glaze.
+- [Herbed Roasted Carrots](https://consantoir.github.io/holiday-meals/thanksgiving/herbed-roasted-carrots.md): Carrots roasted with thyme and rosemary.
 
 ## Appetizers
 
