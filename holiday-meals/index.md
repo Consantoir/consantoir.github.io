@@ -14,5 +14,5 @@ Full holiday spreads built for the table — every dish planned, every recipe te
 ## Recipes in This Section
 
 [!ref Christmas Dinner](christmas.md)
-[!ref Christmas Dinner for Two](christmas-dinner-for-two/index.md)
+[!ref Christmas Dinner for Two](christmas-dinner-for-two.md)
 [!ref Thanksgiving](thanksgiving.md)

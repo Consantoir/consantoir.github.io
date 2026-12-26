@@ -103,34 +103,16 @@ def order_of(fm):
         return 0
 
 
-def section_dirs():
-    """Every folder with an index.md, plus subsections one level down
-    (e.g. holiday-meals/christmas-dinner-for-two), parents first."""
-    def is_section(p):
-        return (p.is_dir() and not p.name.startswith(".") and p.name not in SKIP_DIRS
-                and (p / "index.md").exists())
-
-    for d in sorted(p for p in ROOT.iterdir() if is_section(p)):
-        yield d
-        yield from sorted(p for p in d.iterdir() if is_section(p))
-
-
 def main():
     fix_tags = "--fix-tags" in sys.argv
     problems = []
     sections = []
     index_rows = []
-    for d in section_dirs():
-        folder = d.relative_to(ROOT).as_posix()
+    for d in sorted(p for p in ROOT.iterdir() if p.is_dir()):
+        if d.name.startswith(".") or d.name in SKIP_DIRS or not (d / "index.md").exists():
+            continue
         index_text = (d / "index.md").read_text(encoding="utf-8")
         ifm = front_matter(index_text)
-        # Sidebar position: a subsection sorts directly under its parent section.
-        sort_key = (-order_of(ifm),)
-        if d.parent != ROOT:
-            parent_index = (d.parent / "index.md").read_text(encoding="utf-8")
-            sort_key = (-order_of(front_matter(parent_index)), -order_of(ifm))
-            if f"({d.name}/index.md)" not in parent_index:
-                problems.append(f"{folder}/: not linked from {d.parent.name}/index.md")
         recipes = []
         for f in d.glob("*.md"):
             if f.name == "index.md":
@@ -141,20 +123,20 @@ def main():
             fm = front_matter(t)
             title = re.search(r"^# (.+)$", t, re.M)
             dishes = re.findall(r"^==- (.+)$", t, re.M)
-            rel = f"{folder}/{f.name}"
+            rel = f"{d.name}/{f.name}"
             if not fm.get("source"):
                 problems.append(f"{rel}: no `source:` in front matter")
             if not badges(t):
                 problems.append(f"{rel}: no badge line")
             if f"({f.name})" not in index_text:
-                problems.append(f"{rel}: not linked from {folder}/index.md")
+                problems.append(f"{rel}: not linked from {d.name}/index.md")
             tags = parse_tags(fm.get("tags", ""))
             if tags != tags_from_badges(t):
                 problems.append(f"{rel}: tags {tags} don't match badges {tags_from_badges(t)} "
                                 "(run with --fix-tags)")
             index_rows.append({
                 "title": title.group(1) if title else fm.get("label", ""),
-                "url": f"/{folder}/{f.stem}/",
+                "url": f"/{d.name}/{f.stem}/",
                 "file": rel,
                 "section": ifm.get("label", d.name),
                 "sectionOrder": order_of(ifm),
@@ -165,8 +147,8 @@ def main():
             recipes.append((order_of(fm), f.name, title.group(1) if title else fm.get("label", ""),
                             ", ".join(badges(t)), fm.get("source", ""), dishes))
         recipes.sort(key=lambda r: (-r[0], r[1]))
-        sections.append((sort_key, order_of(ifm), folder, ifm.get("label", d.name), ifm.get("icon", ""), recipes))
-    sections.sort(key=lambda s: s[0])
+        sections.append((order_of(ifm), d.name, ifm.get("label", d.name), ifm.get("icon", ""), recipes))
+    sections.sort(key=lambda s: -s[0])
 
     out = [
         "# Recipe inventory",
@@ -180,7 +162,7 @@ def main():
         "",
     ]
     total = 0
-    for _, order, folder, label, icon, recipes in sections:
+    for order, folder, label, icon, recipes in sections:
         out += [f"## {label} — `{folder}/` (order {order}, icon `{icon}`)", ""]
         if not recipes:
             out += ["_No recipes yet._", ""]
@@ -196,15 +178,14 @@ def main():
         total += len(recipes)
 
     links = []
-    for f in (f for d in section_dirs() for f in d.glob("*.md")):
-        rel = f.relative_to(ROOT).as_posix()
-        text = f.read_text(encoding="utf-8")
-        # Links between recipes; section pages' [!ref] lists aren't cross-links.
-        for target in re.findall(r"(?<!!)\[(?!!ref)[^\]]*\]\(([^):]+\.md)\)", text):
-            links.append(f"- `{rel}` → `{target}`")
+    for f in ROOT.glob("*/*.md"):
+        if f.parts[-2].startswith(".") or f.parts[-2] in SKIP_DIRS:
+            continue
+        for target in re.findall(r"\]\((\.\./[^)]+\.md)\)", f.read_text(encoding="utf-8")):
+            links.append(f"- `{f.parts[-2]}/{f.name}` → `{target}`")
             if not (f.parent / target).resolve().exists():
-                problems.append(f"{rel}: broken link {target}")
-    out += ["## Cross-links between recipes", ""] + (sorted(set(links)) or ["_None._"]) + [""]
+                problems.append(f"{f.parts[-2]}/{f.name}: broken link {target}")
+    out += ["## Cross-links between recipes", ""] + (sorted(links) or ["_None._"]) + [""]
 
     OUT.write_text("\n".join(out), encoding="utf-8")
     print(f"Wrote {OUT.relative_to(ROOT)}: {len(sections)} sections, {total} recipes.")
@@ -212,7 +193,7 @@ def main():
     # Owner rule: the Recipe Index stays at the bottom of the sidebar.
     if INDEX_PAGE.exists():
         idx_order = order_of(front_matter(INDEX_PAGE.read_text(encoding="utf-8")))
-        lowest = min((-s[0][0] for s in sections), default=idx_order + 1)
+        lowest = min((s[0] for s in sections), default=idx_order + 1)
         if idx_order >= lowest:
             problems.append(f"recipe-index.md: order {idx_order} must be lower than every section "
                             f"(lowest is {lowest}) so it stays last in the sidebar")

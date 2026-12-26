@@ -44,8 +44,7 @@ Each folder is a nav section; its `index.md` is the landing page. Higher `order:
 | Order | Folder | Section |
 |---|---|---|
 | 1000 | `welcome.md` | Welcome (home page + badge legend) |
-| 950 | `holiday-meals/` | Holiday Meals (Christmas, Thanksgiving) |
-| 940 *(within Holiday Meals)* | `holiday-meals/christmas-dinner-for-two/` | Christmas Dinner for Two (subsection, one page per recipe) |
+| 950 | `holiday-meals/` | Holiday Meals (Christmas, Christmas Dinner for Two, Thanksgiving) |
 | 900 | `appetizers/` | Appetizers |
 | 850 | `mains/` | Mains |
 | 800 | `quick-dinners/` | Quick Dinners |
@@ -65,7 +64,7 @@ Pitfalls already hit:
 1. Create `<section>/<kebab-name>.md` with front matter `label:` (short sidebar name), `order:` (position within the section), `tags:` (fill in by running `python scripts/inventory.py --fix-tags` after writing the badge line), and `source:` (where it came from: site/author and the source filename, plus "owner's changes" if any). `source:` is never published; it feeds the inventory.
 2. Add a `[!ref Full Title](file.md)` line to that section's `index.md`.
 3. When moving a recipe, use `git mv`, update both landing pages, and fix any relative links (e.g. the coconut rice ↔ mahi bowls cross-links). Moving changes the page URL; tell the owner.
-4. New section: new folder + `index.md` with `label`, `order`, `icon`, a badge line, a one-line blurb, and a "Recipes in This Section" list. Add it to the table above. A subsection is the same thing one level down (e.g. `holiday-meals/christmas-dinner-for-two/`): link its `index.md` from the parent's `index.md`. `inventory.py` handles one level of nesting.
+4. New section: new folder + `index.md` with `label`, `order`, `icon`, a badge line, a one-line blurb, and a "Recipes in This Section" list. Add it to the table above.
 5. Run `python scripts/inventory.py`.
 
 ### Page template
@@ -106,7 +105,7 @@ Advice from the source's notes.
 !!!
 ```
 
-- Use tabs (`+++`) for ingredient groups. Multi-dish pages (holiday meals, sous vide tri-tip) use collapsibles (`==- Title` … `===`) with Ingredients/Instructions tabs inside.
+- Use tabs (`+++`) for ingredient groups. Multi-dish pages (holiday meals, sous vide tri-tip) are one page per menu and use collapsibles (`==- Title` … `===`) with Ingredients/Instructions tabs inside.
 - Turn every note in the source into a callout: `!!!warning` (things that go wrong / plan-ahead), `!!!tip` (technique), `!!!info` (swaps, background), `!!!success` (storage, finishing touches).
 - Plain, direct wording. Keep the source's quantities; if the source is inconsistent, ask the owner rather than guessing.
 

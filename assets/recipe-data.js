@@ -9,27 +9,22 @@ window.RECIPE_DATA = {
   {
    "name": "Main Course",
    "slug": "main-course",
-   "count": 10
+   "count": 9
   },
   {
    "name": "Complete Meal",
    "slug": "complete-meal",
-   "count": 3
+   "count": 4
   },
   {
    "name": "Side",
    "slug": "side",
-   "count": 5
+   "count": 3
   },
   {
    "name": "Soup",
    "slug": "soup",
    "count": 2
-  },
-  {
-   "name": "Sauce",
-   "slug": "sauce",
-   "count": 1
   },
   {
    "name": "Drink",
@@ -54,22 +49,22 @@ window.RECIPE_DATA = {
   {
    "name": "Dairy-Free",
    "slug": "dairy-free",
-   "count": 13
+   "count": 12
   },
   {
    "name": "Gluten-Free",
    "slug": "gluten-free",
-   "count": 19
+   "count": 16
   },
   {
    "name": "Soy-Free",
    "slug": "soy-free",
-   "count": 14
+   "count": 12
   },
   {
    "name": "Make Ahead",
    "slug": "make-ahead",
-   "count": 9
+   "count": 7
   },
   {
    "name": "Make Ahead & Freeze",
@@ -126,17 +121,6 @@ window.RECIPE_DATA = {
    ]
   },
   {
-   "title": "Brown Butter Parsnip and Celeriac Purée",
-   "url": "/holiday-meals/christmas-dinner-for-two/parsnip-celeriac-puree/",
-   "section": "Christmas Dinner for Two",
-   "time": "~35 min",
-   "tags": [
-    "Side",
-    "Gluten-Free",
-    "Make Ahead"
-   ]
-  },
-  {
    "title": "Cheesecake Lemon Bars",
    "url": "/desserts/lemon-cheesecake-bars/",
    "section": "Desserts",
@@ -165,6 +149,19 @@ window.RECIPE_DATA = {
     "Complete Meal",
     "Dairy-Free",
     "Gluten-Free"
+   ]
+  },
+  {
+   "title": "Christmas Dinner for Two",
+   "url": "/holiday-meals/christmas-dinner-for-two/",
+   "section": "Holiday Meals",
+   "time": "",
+   "tags": [
+    "Complete Meal",
+    "Gluten-Free",
+    "Make Ahead",
+    "Air Fryer",
+    "Sous Vide"
    ]
   },
   {
@@ -309,30 +306,6 @@ window.RECIPE_DATA = {
    ]
   },
   {
-   "title": "Port-Cranberry Mushroom Sauce",
-   "url": "/holiday-meals/christmas-dinner-for-two/port-cranberry-mushroom-sauce/",
-   "section": "Christmas Dinner for Two",
-   "time": "~25 min",
-   "tags": [
-    "Sauce",
-    "Gluten-Free",
-    "Make Ahead"
-   ]
-  },
-  {
-   "title": "Sheet-Pan Brussels Sprouts with Pancetta and Pomegranate-Balsamic Glaze",
-   "url": "/holiday-meals/christmas-dinner-for-two/brussels-sprouts-pancetta/",
-   "section": "Christmas Dinner for Two",
-   "time": "~40 min",
-   "tags": [
-    "Side",
-    "Dairy-Free",
-    "Gluten-Free",
-    "Soy-Free",
-    "Air Fryer"
-   ]
-  },
-  {
    "title": "Sous Vide Bloody Mary Vodka",
    "url": "/drinks/bloody-mary-vodka/",
    "section": "Drinks",
@@ -357,19 +330,6 @@ window.RECIPE_DATA = {
     "Dairy-Free",
     "Soy-Free",
     "Sous Vide"
-   ]
-  },
-  {
-   "title": "Sous Vide Prime Tri-Tip with Rosemary, Orange and Allspice",
-   "url": "/holiday-meals/christmas-dinner-for-two/sous-vide-prime-tri-tip/",
-   "section": "Christmas Dinner for Two",
-   "time": "~10–12 hr",
-   "tags": [
-    "Main Course",
-    "Gluten-Free",
-    "Soy-Free",
-    "Sous Vide",
-    "Make Ahead"
    ]
   },
   {

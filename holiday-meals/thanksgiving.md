@@ -20,8 +20,6 @@ Some broths contain gluten. Use a broth labeled gluten-free for the mashed potat
 
 ---
 
-## Recipes
-
 ==- 🍖 Maple-Dijon Spiral Ham
 
 [!badge text="Main Course" variant="contrast"]

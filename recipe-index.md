@@ -22,10 +22,10 @@ Every recipe on the site in one list. Type to search by name, section, or tag, o
 | [Blueberry Peach Crumble (9x13)](desserts/blueberry-peach-crumble.md) | Desserts | ~1 hr 15 min | Dessert · Vegetarian · Soy-Free |
 | [Blueberry Shortbread Bars](desserts/blueberry-shortbread-bars.md) | Desserts | ~1 hr | Dessert · Vegetarian · Soy-Free |
 | [Bourbon Apple Pie](desserts/bourbon-apple-pie.md) | Desserts | ~1 hr 30 min | Dessert · Vegetarian |
-| [Brown Butter Parsnip and Celeriac Purée](holiday-meals/christmas-dinner-for-two/parsnip-celeriac-puree.md) | Christmas Dinner for Two | ~35 min | Side · Gluten-Free · Make Ahead |
 | [Cheesecake Lemon Bars](desserts/lemon-cheesecake-bars.md) | Desserts | ~1 hr 15 min | Dessert · Vegetarian · Soy-Free |
 | [Chef John's Classic Beef Stroganoff](mains/beef-stroganoff.md) | Mains | ~1 hr 45 min | Main Course |
 | [Christmas Dinner](holiday-meals/christmas.md) | Holiday Meals |  | Complete Meal · Dairy-Free · Gluten-Free |
+| [Christmas Dinner for Two](holiday-meals/christmas-dinner-for-two.md) | Holiday Meals |  | Complete Meal · Gluten-Free · Make Ahead · Air Fryer · Sous Vide |
 | [Crispy Parmesan–Panko Air Fryer Pork Chops](quick-dinners/pork-chops.md) | Quick Dinners | ~15 min | Main Course · Air Fryer |
 | [Crispy Ranch Chicken Tenders](quick-dinners/ranch-chicken-tenders.md) | Quick Dinners | ~30 min | Main Course · Make Ahead & Freeze |
 | [Endive Cups with Pear, Pomegranate & Spiced Cranberry-Orange Drizzle](appetizers/endive-cups.md) | Appetizers | ~50 min | Appetizer · Vegan · Dairy-Free · Gluten-Free · Party Starter · Make Ahead |
@@ -38,11 +38,8 @@ Every recipe on the site in one list. Type to search by name, section, or tag, o
 | [Miso-Ginger Glazed Mahi Rice Bowls](mains/mahi-miso-ginger-bowls.md) | Mains | ~1 hr 30 min | Main Course · Dairy-Free · Sous Vide |
 | [Pickled Deviled Eggs with Candied Bacon Shards](appetizers/deviled-eggs-candied-bacon.md) | Appetizers |  | Appetizer · Gluten-Free · Dairy-Free · Party Starter · Make Ahead |
 | [Pork Chops with Mustard Cream Sauce](mains/pork-chops-mustard-cream.md) | Mains | ~30 min | Main Course · Gluten-Free |
-| [Port-Cranberry Mushroom Sauce](holiday-meals/christmas-dinner-for-two/port-cranberry-mushroom-sauce.md) | Christmas Dinner for Two | ~25 min | Sauce · Gluten-Free · Make Ahead |
-| [Sheet-Pan Brussels Sprouts with Pancetta and Pomegranate-Balsamic Glaze](holiday-meals/christmas-dinner-for-two/brussels-sprouts-pancetta.md) | Christmas Dinner for Two | ~40 min | Side · Dairy-Free · Gluten-Free · Soy-Free · Air Fryer |
 | [Sous Vide Bloody Mary Vodka](drinks/bloody-mary-vodka.md) | Drinks | ~3 hr + overnight | Drink · Vegan · Dairy-Free · Gluten-Free · Soy-Free · Make Ahead |
 | [Sous Vide Mahi Tacos with Mango-Lime Salsa](mains/mahi-tacos.md) | Mains | ~1 hr 30 min | Main Course · Gluten-Free · Dairy-Free · Soy-Free · Sous Vide |
-| [Sous Vide Prime Tri-Tip with Rosemary, Orange and Allspice](holiday-meals/christmas-dinner-for-two/sous-vide-prime-tri-tip.md) | Christmas Dinner for Two | ~10–12 hr | Main Course · Gluten-Free · Soy-Free · Sous Vide · Make Ahead |
 | [Sous Vide Tri-Tip with Horseradish Cream Sauce](mains/sous-vide-tri-tip.md) | Mains |  | Gluten-Free · Soy-Free · Sous Vide · Complete Meal |
 | [Thai Pumpkin Soup with Coconut Milk](soups/thai-pumpkin-soup.md) | Soups | 50 min | Soup · Vegan · Dairy-Free · Gluten-Free |
 | [Thai-Inspired Noodle Salad](sides/thai-noodle-salad.md) | Sides |  | Side · Vegan · Dairy-Free · Make Ahead |
