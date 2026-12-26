@@ -5,7 +5,7 @@ exclude:
   - "project-context/"
   - "scripts/"
   - "recipe-inbox/"
-url: https://consantoir.github.io/ # Add your website here
+url: https://conorcooks.com # Also sets the CNAME file GitHub Pages uses
 branding:
   title: Conor's Favorite Recipes
   label: Docs

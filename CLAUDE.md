@@ -1,11 +1,12 @@
 # Conor's Favorite Recipes — maintenance guide
 
-A personal recipe site built with [Retype](https://retype.com) (Markdown → static site) and served by GitHub Pages at https://consantoir.github.io/.
+A personal recipe site built with [Retype](https://retype.com) (Markdown → static site) and served by GitHub Pages at https://conorcooks.com/. The old address, https://consantoir.github.io/, forwards there only while this repository keeps the name `consantoir.github.io`, so don't rename it.
 
 ## How publishing works
 
 - Edit Markdown on `main` and push. `.github/workflows/retype-action.yml` builds the site and force-updates the `retype` branch (`branch: retype`, `update-branch: true` — both required, or the action creates throwaway branches).
 - GitHub Pages serves the `retype` branch from `/`. A second run, "pages build and deployment", follows automatically.
+- `url:` in `retype.yml` sets the site's address. Retype writes it to a `CNAME` file on the `retype` branch, which GitHub Pages reads as the custom domain. The Retype key only works for the domain it's registered to, so change the key and `url:` together.
 - Never edit the `retype` branch by hand. `.retype/` and `retype.manifest` are build output and are gitignored.
 - Check a deploy: `gh run list --repo Consantoir/consantoir.github.io --limit 2`
 
@@ -129,7 +130,7 @@ Advice from the source's notes.
 - **Deep teal** is the owner's chosen palette: blue, green and purple tones, with a warm off-white background and amber only on warning boxes. Every color needs a light and a dark value, and text should have at least 4.5:1 contrast.
 - Main colors (accent, background, links, headings) are in `retype.yml` under `theme:`. Grays and badge colors are in `assets/theme.css`, because Retype 4.5.3 ignores some of those when they're set in `retype.yml`. `assets/recipe-search.css` uses the same variables, so don't put fixed colors there.
 - Badge colors: `success` green, `primary` blue, `danger` plum, `warning` indigo, `info` teal outline, `contrast` dark teal.
-- Breadcrumbs, the "On this page" menu, "See also" links and `theme:` are Retype Pro features. The live build unlocks them with Retype's free github.io community key, stored as the `RETYPE_KEY` repo secret and passed in `.github/workflows/retype-action.yml`. Never commit the key. The "Powered by Retype" line has to stay with this key.
+- Breadcrumbs, the "On this page" menu, "See also" links and `theme:` are Retype Pro features. The live build unlocks them with the Retype Pro key registered to conorcooks.com, stored as the `RETYPE_KEY` repo secret and passed in `.github/workflows/retype-action.yml`. Never commit the key. The "Powered by Retype" line is still on (`poweredByRetype: true`); turning it off is the owner's choice.
 - Local `retype start` uses the Pro preview (`start: pro: true`), so it needs no key. A local `retype build` without the key leaves the Pro features out.
 
 ## Badges

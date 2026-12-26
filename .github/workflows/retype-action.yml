@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Free Retype community key for github.io sites; unlocks the Pro features in retype.yml.
+      # RETYPE_KEY is the Retype Pro key registered to conorcooks.com. It unlocks the Pro features in retype.yml.
       - uses: retypeapp/action-build@latest
         env:
           RETYPE_KEY: ${{ secrets.RETYPE_KEY }}

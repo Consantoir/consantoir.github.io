@@ -11,9 +11,11 @@ What that PR added:
 
 Also live: Christmas Dinner for Two (PR #14, merged and deployed 2026-12-26).
 
-**Pending review (2026-12-26, PR #15):** Christmas and Thanksgiving split into one page per dish to match Christmas Dinner for Two.
+**Live (PR #15, 2026-12-26):** Christmas and Thanksgiving split into one page per dish to match Christmas Dinner for Two.
 
-**Pending review (2026-12-26):** Deep teal colors and Retype Pro features.
+**Live (PR #16, 2026-12-26):** Deep teal colors and Retype Pro features.
+
+**Pending:** move to https://conorcooks.com. Publish only after the new Retype key is saved as `RETYPE_KEY`.
 
 ## How the site got here
 
