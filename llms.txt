@@ -16,6 +16,14 @@
 ## Holiday Meals
 
 - [Christmas Dinner](https://consantoir.github.io/holiday-meals/christmas.md): A full Christmas feast — herb-seared beef tenderloin, all the sides, and two dessert options.
+
+### Christmas Dinner for Two
+
+- [Christmas Dinner for Two](https://consantoir.github.io/holiday-meals/christmas-dinner-for-two/index.md): Sous vide prime tri-tip with a port-cranberry mushroom sauce and two sides.
+- [Sous Vide Prime Tri-Tip with Rosemary, Orange and Allspice](https://consantoir.github.io/holiday-meals/christmas-dinner-for-two/sous-vide-prime-tri-tip.md): Prime tri-tip rubbed with rosemary, orange zest, and allspice, cooked sous vide, then seared and basted in garlic butter. Serve it with the Port-Cranberry Mushroom Sauce.
+- [Port-Cranberry Mushroom Sauce](https://consantoir.github.io/holiday-meals/christmas-dinner-for-two/port-cranberry-mushroom-sauce.md): Browned cremini mushrooms simmered with ruby port, stock, and fresh cranberries, then finished with butter. Made for the Sous Vide Prime Tri-Tip.
+- [Sheet-Pan Brussels Sprouts with Pancetta and Pomegranate-Balsamic Glaze](https://consantoir.github.io/holiday-meals/christmas-dinner-for-two/brussels-sprouts-pancetta.md): Brussels sprouts roasted in pancetta fat until deeply browned, then tossed with a pomegranate-balsamic glaze and topped with crisp pancetta and pomegranate arils.
+- [Brown Butter Parsnip and Celeriac Purée](https://consantoir.github.io/holiday-meals/christmas-dinner-for-two/parsnip-celeriac-puree.md): Parsnips, celeriac, and garlic steamed in the Instant Pot, then blended with thyme brown butter and warm cream until silky.
 - [Thanksgiving](https://consantoir.github.io/holiday-meals/thanksgiving.md): A full Thanksgiving spread. All recipes are dairy-free, gluten-free, and soy-free.
 
 ## Appetizers

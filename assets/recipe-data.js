@@ -9,7 +9,7 @@ window.RECIPE_DATA = {
   {
    "name": "Main Course",
    "slug": "main-course",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Complete Meal",
@@ -19,12 +19,17 @@ window.RECIPE_DATA = {
   {
    "name": "Side",
    "slug": "side",
-   "count": 3
+   "count": 5
   },
   {
    "name": "Soup",
    "slug": "soup",
    "count": 2
+  },
+  {
+   "name": "Sauce",
+   "slug": "sauce",
+   "count": 1
   },
   {
    "name": "Drink",
@@ -49,22 +54,22 @@ window.RECIPE_DATA = {
   {
    "name": "Dairy-Free",
    "slug": "dairy-free",
-   "count": 12
+   "count": 13
   },
   {
    "name": "Gluten-Free",
    "slug": "gluten-free",
-   "count": 15
+   "count": 19
   },
   {
    "name": "Soy-Free",
    "slug": "soy-free",
-   "count": 12
+   "count": 14
   },
   {
    "name": "Make Ahead",
    "slug": "make-ahead",
-   "count": 6
+   "count": 9
   },
   {
    "name": "Make Ahead & Freeze",
@@ -74,12 +79,12 @@ window.RECIPE_DATA = {
   {
    "name": "Air Fryer",
    "slug": "air-fryer",
-   "count": 1
+   "count": 2
   },
   {
    "name": "Sous Vide",
    "slug": "sous-vide",
-   "count": 3
+   "count": 4
   },
   {
    "name": "Party Starter",
@@ -118,6 +123,17 @@ window.RECIPE_DATA = {
    "tags": [
     "Dessert",
     "Vegetarian"
+   ]
+  },
+  {
+   "title": "Brown Butter Parsnip and Celeriac Purée",
+   "url": "/holiday-meals/christmas-dinner-for-two/parsnip-celeriac-puree/",
+   "section": "Christmas Dinner for Two",
+   "time": "~35 min",
+   "tags": [
+    "Side",
+    "Gluten-Free",
+    "Make Ahead"
    ]
   },
   {
@@ -293,6 +309,30 @@ window.RECIPE_DATA = {
    ]
   },
   {
+   "title": "Port-Cranberry Mushroom Sauce",
+   "url": "/holiday-meals/christmas-dinner-for-two/port-cranberry-mushroom-sauce/",
+   "section": "Christmas Dinner for Two",
+   "time": "~25 min",
+   "tags": [
+    "Sauce",
+    "Gluten-Free",
+    "Make Ahead"
+   ]
+  },
+  {
+   "title": "Sheet-Pan Brussels Sprouts with Pancetta and Pomegranate-Balsamic Glaze",
+   "url": "/holiday-meals/christmas-dinner-for-two/brussels-sprouts-pancetta/",
+   "section": "Christmas Dinner for Two",
+   "time": "~40 min",
+   "tags": [
+    "Side",
+    "Dairy-Free",
+    "Gluten-Free",
+    "Soy-Free",
+    "Air Fryer"
+   ]
+  },
+  {
    "title": "Sous Vide Bloody Mary Vodka",
    "url": "/drinks/bloody-mary-vodka/",
    "section": "Drinks",
@@ -317,6 +357,19 @@ window.RECIPE_DATA = {
     "Dairy-Free",
     "Soy-Free",
     "Sous Vide"
+   ]
+  },
+  {
+   "title": "Sous Vide Prime Tri-Tip with Rosemary, Orange and Allspice",
+   "url": "/holiday-meals/christmas-dinner-for-two/sous-vide-prime-tri-tip/",
+   "section": "Christmas Dinner for Two",
+   "time": "~10–12 hr",
+   "tags": [
+    "Main Course",
+    "Gluten-Free",
+    "Soy-Free",
+    "Sous Vide",
+    "Make Ahead"
    ]
   },
   {
