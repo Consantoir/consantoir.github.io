@@ -124,6 +124,14 @@ Advice from the source's notes.
 - `recipe-index.md`: the table between `<!-- index:start -->` and `<!-- index:end -->` is generated; edit the text above it freely. Index URLs take `?tags=gluten-free,vegan&q=text`.
 - Retype re-renders page content after load and drops event listeners, so the index page JS listens at the document level. Keep it that way.
 
+## Colors and Retype Pro
+
+- **Deep teal** is the owner's chosen palette: blue, green and purple tones, with a warm off-white background and amber only on warning boxes. Every color needs a light and a dark value, and text should have at least 4.5:1 contrast.
+- Main colors (accent, background, links, headings) are in `retype.yml` under `theme:`. Grays and badge colors are in `assets/theme.css`, because Retype 4.5.3 ignores some of those when they're set in `retype.yml`. `assets/recipe-search.css` uses the same variables, so don't put fixed colors there.
+- Badge colors: `success` green, `primary` blue, `danger` plum, `warning` indigo, `info` teal outline, `contrast` dark teal.
+- Breadcrumbs, the "On this page" menu, "See also" links and `theme:` are Retype Pro features. The live build unlocks them with Retype's free github.io community key, stored as the `RETYPE_KEY` repo secret and passed in `.github/workflows/retype-action.yml`. Never commit the key. The "Powered by Retype" line has to stay with this key.
+- Local `retype start` uses the Pro preview (`start: pro: true`), so it needs no key. A local `retype build` without the key leaves the Pro features out.
+
 ## Badges
 
 Every recipe's first badge line goes: **course → dietary → servings/yield → other → time.** Use these exact strings (the legend on `welcome.md` must list every course and dietary badge in use — update it when adding one):

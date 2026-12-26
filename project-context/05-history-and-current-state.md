@@ -13,6 +13,8 @@ Also live: Christmas Dinner for Two (PR #14, merged and deployed 2026-12-26).
 
 **Pending review (2026-12-26, PR #15):** Christmas and Thanksgiving split into one page per dish to match Christmas Dinner for Two.
 
+**Pending review (2026-12-26):** Deep teal colors and Retype Pro features.
+
 ## How the site got here
 
 1. **Deployment fixed.** The workflow file was in the repo root instead of `.github/workflows/`. Pages was then pointed at the `retype` branch. Removing `update-branch: true` made the action create throwaway branches, so `branch: retype` + `update-branch: true` are both required.
@@ -32,9 +34,11 @@ Also live: Christmas Dinner for Two (PR #14, merged and deployed 2026-12-26).
 15. **Recipe Index and tag search** (PR #11): searchable index page, `tags:` on every recipe, tag picker in the sidebar Filter and header Search.
 16. **Christmas Dinner for Two** added to Holiday Meals from the owner's PDF, as a subsection with one page per dish (PR #14). `inventory.py` handles one level of nested sections.
 17. **Christmas and Thanksgiving split** into the same layout (PR #15), so every holiday dish has its own tags and Recipe Index entry.
+18. **Deep teal colors and Retype Pro features:** new light and dark palette, breadcrumbs, "On this page" menu and "See also" links, unlocked by the free github.io key (`RETYPE_KEY` secret).
 
 ## Decisions Conor made
 
+- Site colors: Deep teal, chosen over Sage, Plum and an earlier terracotta.
 - Preview first, publish only on his say-so, batch into one commit.
 - Sous vide tri-tip: 20–24 hours (not the source's 4).
 - Esquites: 3 cans fire-roasted corn (drained), 2 pinches salt and pepper, ½ tsp ancho chili powder, 2 small shallots minced, 4 oz cotija.
