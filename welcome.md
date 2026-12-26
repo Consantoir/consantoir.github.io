@@ -2,9 +2,11 @@
 label: Welcome
 order: 1000
 ---
-# Conor's Favorite Recipes
+<picture class="tavern-hero"><source media="(max-width: 767px)" srcset="/assets/arktos-cooks-logo.webp"><img src="/assets/tavern-wide.webp" width="1600" height="550" alt="Arktos the bear in a tavern, holding a frying pan and two steins, beside a sign reading Arktos Cooks"></picture>
 
-Welcome to Conor's Favorite Recipes!
+# Arktos Cooks
+
+Feasts from Arktos' Kitchen
 
 ## Welcome to My Recipe Collection
 

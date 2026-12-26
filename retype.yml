@@ -5,10 +5,10 @@ exclude:
   - "project-context/"
   - "scripts/"
   - "recipe-inbox/"
-url: https://consantoir.github.io/ # Add your website here
+url: https://arktoscooks.com # Also sets the CNAME file GitHub Pages uses
 branding:
-  title: Conor's Favorite Recipes
-  label: Docs
+  title: Arktos Cooks
+  logo: assets/arktos-icon.png
 poweredByRetype: true # Set to false to remove the Powered by Retype branding.
                       # A Retype Pro license is required.
                       # See: https://retype.com/pro
@@ -23,18 +23,18 @@ footer:
 start:
   pro: true
 
-# Main colors (Deep teal). Grays and badge colors are in assets/theme.css.
+# Main colors (Forest and fur). Grays, badge colors and the tavern look are in assets/tavern.css.
 theme:
   base:
-    base-color: "#23606e"
-    base-bg: "#f9f8f2"
-    base-link: "#1d5563"
-    heading-text: "#17363f"
+    base-color: "#3a6340"
+    base-bg: "#f6eed8"
+    base-link: "#2b5e42"
+    heading-text: "#3b2c23"
   dark:
-    base-color: "#7fb8c4"
-    base-bg: "#141c1f"
-    base-link: "#8fc5d0"
-    heading-text: "#e8f2f3"
+    base-color: "#93c08a"
+    base-bg: "#231b14"
+    base-link: "#a6d09b"
+    heading-text: "#f3e6c8"
 
 breadcrumb:
   enabled: true

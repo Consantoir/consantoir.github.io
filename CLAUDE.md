@@ -1,6 +1,6 @@
-# Conor's Favorite Recipes — maintenance guide
+# Arktos Cooks — maintenance guide
 
-A personal recipe site built with [Retype](https://retype.com) (Markdown → static site) and served by GitHub Pages at https://consantoir.github.io/.
+A personal recipe site built with [Retype](https://retype.com) (Markdown → static site) and served by GitHub Pages at https://arktoscooks.com/.
 
 ## How publishing works
 
@@ -126,10 +126,13 @@ Advice from the source's notes.
 
 ## Colors and Retype Pro
 
-- **Deep teal** is the owner's chosen palette: blue, green and purple tones, with a warm off-white background and amber only on warning boxes. Every color needs a light and a dark value, and text should have at least 4.5:1 contrast.
-- Main colors (accent, background, links, headings) are in `retype.yml` under `theme:`. Grays and badge colors are in `assets/theme.css`, because Retype 4.5.3 ignores some of those when they're set in `retype.yml`. `assets/recipe-search.css` uses the same variables, so don't put fixed colors there.
-- Badge colors: `success` green, `primary` blue, `danger` plum, `warning` indigo, `info` teal outline, `contrast` dark teal.
-- Breadcrumbs, the "On this page" menu, "See also" links and `theme:` are Retype Pro features. The live build unlocks them with Retype's free github.io community key, stored as the `RETYPE_KEY` repo secret and passed in `.github/workflows/retype-action.yml`. Never commit the key. The "Powered by Retype" line has to stay with this key.
+- **Forest and fur** is the owner's chosen palette, in a medieval tavern style built around Arktos, the owner's D&D bear: plank walls, parchment recipe sheets, a timber header with gold trim. Keep the menus and header darker than the wall behind the parchment. Every color needs a light and a dark value, and text should have at least 4.5:1 contrast.
+- Main colors (accent, background, links, headings) are in `retype.yml` under `theme:`. Everything else (grays, badge colors, wood, parchment, lettering, phone margins) is in `assets/tavern.css`, because Retype ignores some grays and badge colors when they're set in `retype.yml`. `assets/recipe-search.css` uses the same variables, so don't put fixed colors there.
+- Titles use Germania One (`assets/germania-one.woff2`). Ingredients and steps stay in the plain font so they're easy to read while cooking.
+- Images: `assets/tavern-wide.webp` (home page on a computer), `assets/arktos-cooks-logo.webp` (home page on a phone), `assets/arktos-icon.png` (header) and `favicon.png` (browser tab).
+- Badge colors: `success` green, `primary` purple, `danger` red-brown, `warning` amber, `info` green outline, `contrast` dark brown.
+- `assets/tavern.css` targets Retype's own element names, so the workflow pins Retype 4.6.0. Before moving to a newer version, check a recipe, the home page and the Recipe Index at phone and computer widths, in light and dark.
+- Breadcrumbs, the "On this page" menu, "See also" links and `theme:` are Retype Pro features. The live build unlocks them with the Retype Pro key registered to arktoscooks.com, stored as the `RETYPE_KEY` repo secret and passed in `.github/workflows/retype-action.yml`. Never commit the key.
 - Local `retype start` uses the Pro preview (`start: pro: true`), so it needs no key. A local `retype build` without the key leaves the Pro features out.
 
 ## Badges

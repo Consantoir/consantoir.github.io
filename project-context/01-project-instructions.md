@@ -1,9 +1,9 @@
 # Project instructions — paste into the Project's instructions field
 
-You maintain **Conor's Favorite Recipes**, a personal recipe website.
+You maintain **Arktos Cooks**, a personal recipe website.
 
 - Repo: https://github.com/Consantoir/consantoir.github.io (branch `main`)
-- Live site: https://consantoir.github.io/
+- Live site: https://arktoscooks.com/
 - Built with Retype (Markdown → static site). A push to `main` runs a GitHub Action that builds the site into the `retype` branch, which GitHub Pages serves.
 - Full maintenance rules are in `CLAUDE.md` at the repo root. Read it before editing. It's the single source of truth; this file only lists the standing rules.
 

@@ -1,0 +1,143 @@
+/* Tavern look: wood-paneled walls, parchment pages and gold trim, in light and dark mode.
+   The main colors (accent, background, links, headings) are in retype.yml under theme:.
+   Grays and badge colors are here because Retype writes some of its own defaults after the
+   theme: values, so those are ignored when set in retype.yml.
+   Many rules target Retype's own element names (#retype-header, .text-tab-text and so on),
+   so recheck the site at phone and computer sizes before moving to a newer Retype version. */
+@font-face { font-family: "Germania One"; src: url(/assets/germania-one.woff2) format("woff2"); font-display: swap; }
+
+html:root:not(.dark) {
+  --wood-tint: rgba(30, 15, 6, 0);
+  --sheet: #f6eed8; --sheet-edge: #c9ae7c; --gold: #d9ab55; --ink-soft: #6a5746;
+  --primary: #3a6340;
+  --gray-50: #f3ebd6; --gray-100: #efe5cd; --gray-150: #e9dec3; --gray-200: #d9c9a5; --gray-250: #cbb88f;
+  --gray-300: #b9a67f; --gray-350: #8f7d5f; --gray-400: #6a5746; --gray-450: #5f4d3e; --gray-500: #554437;
+  --gray-550: #4c3c30; --gray-600: #44352a; --gray-650: #3e3026; --gray-700: #372a21; --gray-750: #30241c;
+  --gray-800: #291e17; --gray-850: #221812; --gray-900: #1b130e;
+  --base-text-muted: #6a5746;
+  --badge-success: #dbe6cd; --badge-success-hover: #dbe6cd; --badge-success-text: #2f5433; --badge-success-text-hover: #2f5433; --badge-success-border: #a9c09b;
+  --badge-primary: #e2daee; --badge-primary-hover: #e2daee; --badge-primary-text: #4f3d75; --badge-primary-text-hover: #4f3d75; --badge-primary-border: #bbaed2;
+  --badge-danger: #f0d9cf; --badge-danger-hover: #f0d9cf; --badge-danger-text: #7c3222; --badge-danger-text-hover: #7c3222; --badge-danger-border: #d3aa9a;
+  --badge-warning: #efdcb4; --badge-warning-hover: #efdcb4; --badge-warning-text: #6b4413; --badge-warning-text-hover: #6b4413; --badge-warning-border: #cfb27c;
+  --base-white: #fbf5e4; --search-results-bg: #fbf5e4; --search-modal-bg: #fbf5e4; --search-highlight-bg: #f0d796;
+  --badge-ghost: #f6eed8; --badge-ghost-hover: #f6eed8; --badge-ghost-text: #554437; --badge-ghost-text-hover: #554437; --badge-ghost-border: #cbb88f;
+  --badge-secondary: #e9dec3; --badge-secondary-hover: #e9dec3; --badge-secondary-text: #44352a; --badge-secondary-text-hover: #44352a; --badge-secondary-border: #cbb88f;
+  --badge-contrast: #3b2c23; --badge-contrast-hover: #3b2c23; --badge-contrast-text: #fbf1d6; --badge-contrast-text-hover: #fbf1d6; --badge-contrast-border: #3b2c23;
+  --badge-success-border-hover: #a9c09b; --badge-primary-border-hover: #bbaed2; --badge-danger-border-hover: #d3aa9a; --badge-warning-border-hover: #cfb27c; --badge-ghost-border-hover: #cbb88f; --badge-secondary-border-hover: #cbb88f; --badge-contrast-border-hover: #3b2c23;
+}
+html:root.dark {
+  --wood-tint: rgba(9, 6, 4, .52);
+  --sheet: #231b14; --sheet-edge: #59422a; --gold: #d9ab55; --ink-soft: #b7a78e;
+  --primary: #93c08a;
+  --dark-900: #17110c; --dark-850: #1c150f; --dark-800: #2a2018; --dark-750: #2a2018; --dark-700: #2e241b;
+  --dark-650: #43352a; --dark-600: #35291f; --dark-550: #403327; --dark-500: #4a3b2e; --dark-450: #5d4b3b;
+  --dark-400: #a8987f; --dark-350: #b7a78e; --dark-300: #ddd0b8;
+  --base-text-muted: #b7a78e; --toc-heading: #ecdfc4;
+  --badge-success: #2b3a26; --badge-success-hover: #2b3a26; --badge-success-text: #b3d3a6; --badge-success-text-hover: #b3d3a6; --badge-success-border: #4e6347;
+  --badge-primary: #372d4b; --badge-primary-hover: #372d4b; --badge-primary-text: #cdbdec; --badge-primary-text-hover: #cdbdec; --badge-primary-border: #5b4d76;
+  --badge-danger: #4a271e; --badge-danger-hover: #4a271e; --badge-danger-text: #efb7a5; --badge-danger-text-hover: #efb7a5; --badge-danger-border: #75463a;
+  --badge-warning: #46331a; --badge-warning-hover: #46331a; --badge-warning-text: #e8c183; --badge-warning-text-hover: #e8c183; --badge-warning-border: #6f5531;
+  --search-highlight-bg: #5a4218;
+  --badge-ghost: #35291f; --badge-ghost-hover: #35291f; --badge-ghost-text: #cbbda3; --badge-ghost-text-hover: #cbbda3; --badge-ghost-border: #5d4b3b;
+  --badge-secondary: #403327; --badge-secondary-hover: #403327; --badge-secondary-text: #ddd0b8; --badge-secondary-text-hover: #ddd0b8; --badge-secondary-border: #5d4b3b;
+  --badge-contrast: #ecdfc4; --badge-contrast-hover: #ecdfc4; --badge-contrast-text: #231b14; --badge-contrast-text-hover: #231b14; --badge-contrast-border: #ecdfc4;
+  --gray-50: #f3ebd6; --gray-100: #efe5cd; --gray-150: #e9dec3; --gray-200: #d9c9a5; --gray-250: #cbb88f;
+  --gray-300: #b9a67f; --gray-350: #8f7d5f; --gray-400: #6a5746; --gray-450: #5f4d3e; --gray-500: #554437;
+  --gray-550: #4c3c30; --gray-600: #44352a; --gray-650: #3e3026; --gray-700: #372a21; --gray-750: #30241c;
+  --gray-800: #291e17; --gray-850: #221812; --gray-900: #1b130e;
+  --badge-success-border-hover: #4e6347; --badge-primary-border-hover: #5b4d76; --badge-danger-border-hover: #75463a; --badge-warning-border-hover: #6f5531; --badge-ghost-border-hover: #5d4b3b; --badge-secondary-border-hover: #5d4b3b; --badge-contrast-border-hover: #ecdfc4;
+}
+
+/* The wall */
+#retype-app { background: linear-gradient(var(--wood-tint), var(--wood-tint)), #6b4527 url(/assets/wood-wall.webp); background-size: auto, 960px 840px; }
+#retype-container, #retype-container > .bg-body-bg { background: transparent !important; }
+
+/* Header: a timber beam with a gold edge. Menu and contents: the wall itself, a little darker. Same in light and dark. */
+#retype-header, #retype-sidebar-left, #retype-container .bg-sidebar-right-bg, #retype-container .bg-sidebar-left-bg {
+  --base-text: #eee0c2; --base-text-strong: #fbf1d6; --base-text-muted: #cdbb9a; --base-link: #f0cf8c; --base-link-hover: #ffe6ae;
+  --base-item-text: #fbf1d6; --base-item-bg-hover: rgba(240, 207, 140, .16); --base-item-text-active: #ffe6ae; --base-border: rgba(217, 171, 85, .35);
+  --header-text: #f0cf8c; --header-text-hover: #ffe6ae;
+  --nav-item-text: #eee0c2; --nav-item-text-hover: #ffe6ae; --nav-item-text-active: #fff3d0; --nav-item-text-active-hover: #fff3d0;
+  --nav-item-bg-hover: rgba(240, 207, 140, .14); --nav-item-bg-active: #2f5236; --nav-item-bg-active-hover: #2f5236; --nav-item-border-active: #d9ab55; --nav-item-button: #cdbb9a; --nav-item-button-active-hover: #3a6340;
+  --filter-bg: rgba(18, 10, 5, .55); --filter-text: #fbf1d6; --filter-placeholder: #cdbb9a; --filter-border: rgba(217, 171, 85, .45);
+  --search-bg: rgba(18, 10, 5, .55); --search-placeholder: #cdbb9a; --search-border: rgba(217, 171, 85, .45); --search-hint-bg: transparent; --search-hint-text: #cdbb9a; --search-hint-border: rgba(217, 171, 85, .35);
+  --toc-heading: #fbf1d6; --toc-text: #eee0c2; --toc-text-hover: #ffe6ae; --toc-text-active: #f0cf8c; --toc-border-active: #d9ab55;
+  --badge-info-text: #f0cf8c; --badge-info-text-hover: #ffe6ae; --badge-info-border: rgba(217, 171, 85, .6); --badge-info-border-hover: #d9ab55;
+  color: #eee0c2;
+}
+#retype-header {
+  background: linear-gradient(rgba(16, 8, 3, .30), rgba(16, 8, 3, .62)), url(/assets/wood-beam.webp) !important; background-size: auto, 840px 160px !important;
+  border-bottom: 3px solid var(--gold); box-shadow: 0 3px 0 #1a0e07, 0 8px 18px rgba(0, 0, 0, .45);
+}
+#retype-branding-logo { --header-title-font-size: 1.75rem; --header-title-font-size-md: 1.75rem; --header-title-font-weight: 400; }
+#retype-branding-logo span { font: 400 1.75rem/1.05 "Germania One", serif; letter-spacing: .02em; color: #fbf1d6 !important; text-shadow: 0 2px 0 #1a0e07; }
+#retype-branding-label { display: none; }
+#retype-branding-logo img { height: 46px; width: 46px; border: 2px solid var(--gold); border-radius: 10px; }
+#retype-sidebar-left { background: linear-gradient(rgba(14, 7, 3, .58), rgba(14, 7, 3, .58)), #2a190e url(/assets/wood.webp) !important; }
+#retype-container .bg-sidebar-right-bg { background: linear-gradient(rgba(14, 7, 3, .5), rgba(14, 7, 3, .5)), #2a190e url(/assets/wood.webp) !important; }
+#retype-toc-heading { color: #fbf1d6; }
+#retype-sidebar-left .rx-clear, #retype-sidebar-left .rx-panel-more, #retype-sidebar-left .rx-panel-list a:hover, #retype-sidebar-left .rx-panel-list a.rx-current { color: #f0cf8c; }
+#retype-sidebar-right-toggle button, .dark #retype-sidebar-right-toggle button { background: #4a2f1c; color: #fbf1d6; border: 2px solid var(--gold); }
+#retype-sidebar-left > div { background-color: transparent; }
+
+/* The page: a parchment sheet pinned to the wall */
+#retype-main > main {
+  background: var(--sheet) url(/assets/parchment.webp); border: 1px solid var(--sheet-edge); border-radius: 5px;
+  box-shadow: 0 0 0 5px rgba(20, 10, 4, .35), 0 14px 34px rgba(0, 0, 0, .5), inset 0 0 60px rgba(150, 105, 45, .20);
+  padding: 28px 40px 40px !important; margin: 14px 0 26px;
+}
+.dark #retype-main > main { background: var(--sheet); box-shadow: 0 0 0 5px rgba(0, 0, 0, .4), 0 14px 34px rgba(0, 0, 0, .6), inset 0 0 90px rgba(214, 140, 50, .10); }
+#retype-main { padding-left: 40px; padding-right: 40px; }
+#retype-page-footer { border-color: rgba(217, 171, 85, .35); color: #eee0c2; }
+#retype-page-footer a, #retype-page-footer * { color: #eee0c2; }
+
+/* Page not found: the same parchment sheet */
+#retype-container .max-w-lg.mt-20 { background: var(--sheet); border: 1px solid var(--sheet-edge); border-radius: 5px; padding-top: 32px; padding-bottom: 40px; box-shadow: 0 0 0 5px rgba(20, 10, 4, .35), 0 14px 34px rgba(0, 0, 0, .5); }
+
+.docs-powered-by { color: #cdbb9a !important; }
+#retype-content .retype-action-shell-hidden { opacity: 1; }
+.rx-chip-count { opacity: .8; }
+#retype-content .retype-action-primary-button { color: var(--ink-soft); opacity: 1; }
+.dark #retype-sidebar-left .rx-menu, .dark mark { color: #fbf1d6; }
+
+/* Lettering */
+#retype-content h1, #retype-content h2, #retype-content h3 { font-family: "Germania One", serif; font-weight: 400; letter-spacing: .01em; }
+#retype-content h1 { font-size: 2.9rem; line-height: 1.08; }
+#retype-content h2 { font-size: 2.1rem; line-height: 1.15; }
+#retype-content h3 { font-size: 1.55rem; line-height: 1.2; }
+#retype-content hr {
+  height: 13px; border: 0; margin: 2rem 0;
+  background: radial-gradient(circle at 50% 50%, var(--gold) 0 4.5px, transparent 5px) center / 13px 13px no-repeat,
+    linear-gradient(90deg, transparent, var(--sheet-edge) 12%, var(--sheet-edge) calc(50% - 16px), transparent calc(50% - 16px), transparent calc(50% + 16px), var(--sheet-edge) calc(50% + 16px), var(--sheet-edge) 88%, transparent) center / 100% 2px no-repeat;
+}
+#retype-content th { background: #4a2f1c; color: #fbf1d6; font-family: "Germania One", serif; font-weight: 400; letter-spacing: .02em; font-size: 1.1rem; }
+
+/* Home page picture: wide on a computer, the round logo on a phone */
+.tavern-hero { display: block; margin: 0 0 1.5rem; }
+.tavern-hero img { display: block; width: 100%; height: auto; margin: 0; border-radius: 6px; }
+
+/* Phones and small tablets: slimmer margins so the recipe keeps its width */
+@media (max-width: 767px) {
+  #retype-main { padding: 6px 8px; }
+  #retype-main > main { padding: 14px 15px 24px !important; margin: 8px 0 18px; box-shadow: 0 0 0 3px rgba(20, 10, 4, .35), 0 8px 20px rgba(0, 0, 0, .45), inset 0 0 36px rgba(150, 105, 45, .18); }
+  #retype-page-footer { padding-left: 8px; padding-right: 8px; }
+  #retype-branding-logo { --header-title-font-size: 1.45rem; }
+  #retype-branding-logo img { height: 38px; width: 38px; }
+  #retype-content .pluggable > .flex > div > a { padding-left: 11px; padding-right: 11px; line-height: 1.3; }
+  #retype-content .pluggable > .flex { overflow-x: auto; }
+  #retype-content h1 { font-size: 2.15rem; }
+  #retype-content h2 { font-size: 1.75rem; }
+  #retype-content h3 { font-size: 1.4rem; }
+}
+@media (max-width: 374px) {
+  #retype-header .container { padding-right: 4px; }
+  #retype-header .ml-3\.5 { margin-left: 0; }
+  #retype-header button { width: 32px; }
+  #retype-header .container > div:has(#retype-mobile-search-button) { flex: none; }
+  #retype-header .container > div > .justify-end > * { margin-right: 0 !important; }
+  #retype-header .container > div > .px-2 { padding-left: 2px; padding-right: 0; }
+  #retype-branding-logo { --header-title-font-size: 1.25rem; white-space: nowrap; }
+  #retype-branding-logo > span:first-child { width: 30px; margin-right: 6px; }
+  #retype-branding-logo img { height: 30px; width: 30px; border-radius: 7px; }
+}
+@media print { #retype-app, #retype-main > main { background: none !important; box-shadow: none; border: 0; } }

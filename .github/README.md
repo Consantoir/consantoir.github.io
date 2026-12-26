@@ -1,6 +1,6 @@
-# Conor's Favorite Recipes
+# Arktos Cooks
 
-Source for **https://consantoir.github.io/**, a personal recipe site built with [Retype](https://retype.com) and hosted on GitHub Pages.
+Source for **https://arktoscooks.com/**, a personal recipe site built with [Retype](https://retype.com) and hosted on GitHub Pages.
 
 ## How it works
 

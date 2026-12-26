@@ -11,9 +11,9 @@ What that PR added:
 
 Also live: Christmas Dinner for Two (PR #14, merged and deployed 2026-12-26).
 
-**Pending review (2026-12-26, PR #15):** Christmas and Thanksgiving split into one page per dish to match Christmas Dinner for Two.
+Also live: Christmas and Thanksgiving split into one page per dish (PR #15), and the Deep teal colors with Retype Pro features (PR #16), both deployed 2026-12-26.
 
-**Pending review (2026-12-26):** Deep teal colors and Retype Pro features.
+**Waiting to launch:** the Arktos Cooks rename and tavern theme. It must not be merged until arktoscooks.com is bought and the `RETYPE_KEY` secret holds a Retype Pro key for that domain.
 
 ## How the site got here
 
@@ -35,10 +35,13 @@ Also live: Christmas Dinner for Two (PR #14, merged and deployed 2026-12-26).
 16. **Christmas Dinner for Two** added to Holiday Meals from the owner's PDF, as a subsection with one page per dish (PR #14). `inventory.py` handles one level of nested sections.
 17. **Christmas and Thanksgiving split** into the same layout (PR #15), so every holiday dish has its own tags and Recipe Index entry.
 18. **Deep teal colors and Retype Pro features:** new light and dark palette, breadcrumbs, "On this page" menu and "See also" links, unlocked by the free github.io key (`RETYPE_KEY` secret).
+19. **Arktos Cooks rename and tavern theme:** new name, logo, home page picture, Forest and fur colors, wood and parchment backgrounds, and the arktoscooks.com address. Retype pinned to 4.6.0.
 
 ## Decisions Conor made
 
-- Site colors: Deep teal, chosen over Sage, Plum and an earlier terracotta.
+- Site name: Arktos Cooks, tagline "Feasts from Arktos' Kitchen".
+- Site colors: Forest and fur, replacing Deep teal. Logos must look like the real Arktos renders. No hammer.
+- Dark wood for the header and menus, slightly lighter wood behind the parchment.
 - Preview first, publish only on his say-so, batch into one commit.
 - Sous vide tri-tip: 20–24 hours (not the source's 4).
 - Esquites: 3 cans fire-roasted corn (drained), 2 pinches salt and pepper, ½ tsp ancho chili powder, 2 small shallots minced, 4 oz cotija.
@@ -57,4 +60,4 @@ Also live: Christmas Dinner for Two (PR #14, merged and deployed 2026-12-26).
 - `holiday-meals/christmas-dinner-for-two/parsnip-celeriac-puree.md`: the purée's "~35 min" total is an estimate (source gives no total).
 - `desserts/blueberry-shortbread-bars.md`: source says "½ teaspoon ice water, or more if needed". Kept as written.
 - The "Makes ~6 cups" yield on the lemonade is an estimate (source said "1 recipe").
-- The workflow's `retypeapp/action-build` and `action-github-pages` steps are pinned to `@latest`; if a deploy breaks after a Retype release, check there first.
+- The workflow pins `retypeapp/action-build` and `action-github-pages` to v4.6.0 so a Retype release can't change the tavern theme unnoticed.

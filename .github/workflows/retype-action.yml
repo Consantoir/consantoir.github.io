@@ -17,12 +17,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Free Retype community key for github.io sites; unlocks the Pro features in retype.yml.
-      - uses: retypeapp/action-build@latest
+      # Pinned: assets/tavern.css depends on this Retype version. Test the theme before moving to a newer one.
+      # RETYPE_KEY is the Retype Pro key registered to arktoscooks.com; it unlocks the Pro features in retype.yml.
+      - uses: retypeapp/action-build@v4.6.0
         env:
           RETYPE_KEY: ${{ secrets.RETYPE_KEY }}
 
-      - uses: retypeapp/action-github-pages@latest
+      - uses: retypeapp/action-github-pages@v4.6.0
         with:
           branch: retype
           update-branch: true
