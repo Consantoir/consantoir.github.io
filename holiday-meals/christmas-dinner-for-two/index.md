@@ -7,7 +7,11 @@ icon: gift
 
 [!badge text="Gluten-Free" variant="info"] [!badge text="Sous Vide" variant="warning"]
 
-Sous vide prime tri-tip with a port-cranberry mushroom sauce and two sides. Each recipe serves 6, so two people will have leftovers. Storage and reheating notes are on the recipe pages.
+Sous vide prime tri-tip with a port-cranberry mushroom sauce and two sides.
+
+!!!info Made with leftovers in mind
+This is a dinner for two, but each recipe serves 6 so there's plenty left over. Storage and reheating notes are on the recipe pages.
+!!!
 
 ---
 

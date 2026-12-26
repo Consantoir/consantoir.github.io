@@ -22,7 +22,7 @@ Home page with the badge legend. Must list every course and dietary badge used b
 
 | File | Order | Title | Badges | Source |
 |---|---|---|---|---|
-| `sous-vide-prime-tri-tip.md` | 900 | Sous Vide Prime Tri-Tip with Rosemary, Orange and Allspice | Main Course, Gluten-Free, Soy-Free, Serves 6, Sous Vide, Make Ahead, ~10–12 hr | Owner's PDF (Christmas Tri-Tip Dinner Recipes.pdf) |
+| `sous-vide-prime-tri-tip.md` | 900 | Sous Vide Prime Tri-Tip with Rosemary, Orange and Allspice | Main Course, Gluten-Free, Soy-Free, Serves 6, Sous Vide, Make Ahead, ~10–12 hr | Owner's PDF (Christmas Tri-Tip Dinner Recipes.pdf); rosemary sprigs changed from 2 to 3 by owner |
 | `port-cranberry-mushroom-sauce.md` | 800 | Port-Cranberry Mushroom Sauce | Sauce, Gluten-Free, Serves 6, Makes ~1½ cups, Make Ahead, ~25 min | Owner's PDF (Christmas Tri-Tip Dinner Recipes.pdf) |
 | `brussels-sprouts-pancetta.md` | 700 | Sheet-Pan Brussels Sprouts with Pancetta and Pomegranate-Balsamic Glaze | Side, Dairy-Free, Gluten-Free, Soy-Free, Serves 6, Air Fryer, ~40 min | Owner's PDF (Christmas Tri-Tip Dinner Recipes.pdf) |
 | `parsnip-celeriac-puree.md` | 600 | Brown Butter Parsnip and Celeriac Purée | Side, Gluten-Free, Serves 6, Makes ~4 cups, Make Ahead, ~35 min | Owner's PDF (Christmas Tri-Tip Dinner Recipes.pdf) |

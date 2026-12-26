@@ -2,7 +2,7 @@
 label: Prime Tri-Tip
 order: 900
 tags: ["Main Course", "Gluten-Free", "Soy-Free", "Sous Vide", "Make Ahead"]
-source: "Owner's PDF (Christmas Tri-Tip Dinner Recipes.pdf)"
+source: "Owner's PDF (Christmas Tri-Tip Dinner Recipes.pdf); rosemary sprigs changed from 2 to 3 by owner"
 ---
 # Sous Vide Prime Tri-Tip with Rosemary, Orange and Allspice
 
@@ -34,7 +34,7 @@ The tri-tip needs **10–12 hours** in the water bath, plus 15 minutes of prep a
 - 1 tsp orange zest
 - ¼ tsp ground allspice
 +++ Bag and Sear
-- 2 fresh rosemary sprigs
+- 3 fresh rosemary sprigs *(2 for the bag, 1 for the sear)*
 - 1 tbsp avocado oil or other high-heat oil
 - 2 tbsp butter, for basting
 - 2 garlic cloves, smashed
@@ -46,10 +46,10 @@ The tri-tip needs **10–12 hours** in the water bath, plus 15 minutes of prep a
 
 1. **Heat the water** — set the sous vide to **133°F** for medium-rare with well-rendered fat, or **135°F** for a touch more done.
 2. **Season** — pat the tri-tip dry. Mix the salt, pepper, garlic powder, chopped rosemary, orange zest, and allspice, and rub it over every side.
-3. **Bag it** — seal the tri-tip with the rosemary sprigs, removing as much air as possible.
+3. **Bag it** — seal the tri-tip with 2 of the rosemary sprigs, removing as much air as possible.
 4. **Cook** — submerge for **10–12 hours** (8–12 is ideal for prime). Keep the bag fully under water and top off the water as needed.
 5. **Dry thoroughly** — remove the meat and save the bag juices for the sauce. Pat the surface very dry. For a better sear, chill the meat in ice water for 10 minutes first.
-6. **Sear** — heat a cast-iron skillet until smoking, add the oil, and sear **60–90 seconds per side**, including the edges. In the last minute, add the butter, smashed garlic, and a rosemary sprig, and spoon the foaming butter over the meat.
+6. **Sear** — heat a cast-iron skillet until smoking, add the oil, and sear **60–90 seconds per side**, including the edges. In the last minute, add the butter, smashed garlic, and the last rosemary sprig, and spoon the foaming butter over the meat.
 7. **Slice** — rest 5 minutes. Cut the roast in two where the grain changes direction, near the middle, then slice each piece thinly against its own grain.
 
 ---

@@ -41,12 +41,12 @@ What that PR added:
 - Lemonade page credits *He Who Fights with Monsters* by Shirtaloon (Book 4).
 - No animal-rennet notes on Vegetarian recipes.
 - Section is spelled "Appetizers".
+- Christmas Dinner for Two: recipes stay at 6 servings, with a note that the menu is made with leftovers in mind. Tri-tip uses 3 rosemary sprigs (2 in the bag, 1 in the sear).
 
 ## Known soft spots
 
-- `holiday-meals/christmas-dinner-for-two/`: the section is "for Two" but the source recipes serve 6; quantities kept as written. The purée's "~35 min" is an estimate that includes the Instant Pot coming to pressure.
-- `holiday-meals/christmas-dinner-for-two/sous-vide-prime-tri-tip.md`: the source lists 2 rosemary sprigs, bags them, then uses one more in the sear. Kept as written.
 - `soups/butternut-squash-soup.md`: the source scan was mostly unreadable, so the recipe was reconstructed from the visible parts and the standard Food Network version. Verify against the original if Conor has it.
+- `holiday-meals/christmas-dinner-for-two/parsnip-celeriac-puree.md`: the "~35 min" total is an estimate (source gives no total).
 - `desserts/blueberry-shortbread-bars.md`: source says "½ teaspoon ice water, or more if needed". Kept as written.
 - The "Makes ~6 cups" yield on the lemonade is an estimate (source said "1 recipe").
 - The workflow's `retypeapp/action-build` and `action-github-pages` steps are pinned to `@latest`; if a deploy breaks after a Retype release, check there first.
