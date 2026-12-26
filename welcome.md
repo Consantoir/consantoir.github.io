@@ -10,7 +10,7 @@ Feasts from Arktos' Kitchen
 
 ## Welcome to My Recipe Collection
 
-Here you will find all my favorite recipes, carefully curated for every occasion and mood. Let's start cooking!
+I am Arktos. I like a good fight, good food, and good ale. I walked many roads and found all three. When a tavern fed me well, I asked for the recipe. When the cook said no, I asked louder. Now I have many recipes to share. Sit. Eat. Grab an ale.
 
 ---
 
